@@ -1,0 +1,640 @@
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.9451107391432743e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/1000 acceptance=0.679
+burn-in 20/1000 acceptance=0.671
+burn-in 30/1000 acceptance=0.695
+burn-in 40/1000 acceptance=0.700
+burn-in 50/1000 acceptance=0.683
+burn-in 60/1000 acceptance=0.720
+burn-in 70/1000 acceptance=0.720
+burn-in 80/1000 acceptance=0.708
+burn-in 90/1000 acceptance=0.654
+burn-in 100/1000 acceptance=0.675
+burn-in 110/1000 acceptance=0.679
+burn-in 120/1000 acceptance=0.687
+burn-in 130/1000 acceptance=0.720
+burn-in 140/1000 acceptance=0.687
+burn-in 150/1000 acceptance=0.667
+burn-in 160/1000 acceptance=0.679
+burn-in 170/1000 acceptance=0.679
+burn-in 180/1000 acceptance=0.683
+burn-in 190/1000 acceptance=0.716
+burn-in 200/1000 acceptance=0.695
+burn-in 210/1000 acceptance=0.720
+burn-in 220/1000 acceptance=0.675
+burn-in 230/1000 acceptance=0.695
+burn-in 240/1000 acceptance=0.675
+burn-in 250/1000 acceptance=0.733
+burn-in 260/1000 acceptance=0.712
+burn-in 270/1000 acceptance=0.724
+burn-in 280/1000 acceptance=0.675
+burn-in 290/1000 acceptance=0.626
+burn-in 300/1000 acceptance=0.720
+burn-in 310/1000 acceptance=0.720
+burn-in 320/1000 acceptance=0.700
+burn-in 330/1000 acceptance=0.626
+burn-in 340/1000 acceptance=0.626
+burn-in 350/1000 acceptance=0.774
+burn-in 360/1000 acceptance=0.667
+burn-in 370/1000 acceptance=0.700
+burn-in 380/1000 acceptance=0.720
+burn-in 390/1000 acceptance=0.650
+burn-in 400/1000 acceptance=0.720
+burn-in 410/1000 acceptance=0.712
+burn-in 420/1000 acceptance=0.700
+burn-in 430/1000 acceptance=0.621
+burn-in 440/1000 acceptance=0.704
+burn-in 450/1000 acceptance=0.675
+burn-in 460/1000 acceptance=0.704
+burn-in 470/1000 acceptance=0.708
+burn-in 480/1000 acceptance=0.691
+burn-in 490/1000 acceptance=0.700
+burn-in 500/1000 acceptance=0.716
+burn-in 510/1000 acceptance=0.753
+burn-in 520/1000 acceptance=0.675
+burn-in 530/1000 acceptance=0.745
+burn-in 540/1000 acceptance=0.695
+burn-in 550/1000 acceptance=0.671
+burn-in 560/1000 acceptance=0.745
+burn-in 570/1000 acceptance=0.745
+burn-in 580/1000 acceptance=0.671
+burn-in 590/1000 acceptance=0.691
+burn-in 600/1000 acceptance=0.679
+burn-in 610/1000 acceptance=0.683
+burn-in 620/1000 acceptance=0.704
+burn-in 630/1000 acceptance=0.745
+burn-in 640/1000 acceptance=0.712
+burn-in 650/1000 acceptance=0.716
+burn-in 660/1000 acceptance=0.679
+burn-in 670/1000 acceptance=0.700
+burn-in 680/1000 acceptance=0.700
+burn-in 690/1000 acceptance=0.691
+burn-in 700/1000 acceptance=0.691
+burn-in 710/1000 acceptance=0.708
+burn-in 720/1000 acceptance=0.704
+burn-in 730/1000 acceptance=0.724
+burn-in 740/1000 acceptance=0.745
+burn-in 750/1000 acceptance=0.704
+burn-in 760/1000 acceptance=0.691
+burn-in 770/1000 acceptance=0.716
+burn-in 780/1000 acceptance=0.728
+burn-in 790/1000 acceptance=0.712
+burn-in 800/1000 acceptance=0.733
+burn-in 810/1000 acceptance=0.728
+burn-in 820/1000 acceptance=0.720
+burn-in 830/1000 acceptance=0.716
+burn-in 840/1000 acceptance=0.728
+burn-in 850/1000 acceptance=0.617
+burn-in 860/1000 acceptance=0.724
+burn-in 870/1000 acceptance=0.708
+burn-in 880/1000 acceptance=0.675
+burn-in 890/1000 acceptance=0.687
+burn-in 900/1000 acceptance=0.691
+burn-in 910/1000 acceptance=0.667
+burn-in 920/1000 acceptance=0.704
+burn-in 930/1000 acceptance=0.708
+burn-in 940/1000 acceptance=0.724
+burn-in 950/1000 acceptance=0.683
+burn-in 960/1000 acceptance=0.675
+burn-in 970/1000 acceptance=0.663
+burn-in 980/1000 acceptance=0.704
+burn-in 990/1000 acceptance=0.679
+burn-in 1000/1000 acceptance=0.704
+sample 1 S=123.305191 <phi2>=0.115714 accept=0.642
+sample 2 S=131.182431 <phi2>=0.125825 accept=0.675
+sample 3 S=132.794798 <phi2>=0.116339 accept=0.737
+sample 4 S=119.670781 <phi2>=0.113161 accept=0.650
+sample 5 S=127.128549 <phi2>=0.126334 accept=0.695
+sample 6 S=129.216601 <phi2>=0.116304 accept=0.704
+sample 7 S=110.458056 <phi2>=0.114807 accept=0.737
+sample 8 S=114.338051 <phi2>=0.107063 accept=0.663
+sample 9 S=119.085922 <phi2>=0.104464 accept=0.724
+sample 10 S=123.348141 <phi2>=0.121134 accept=0.663
+sample 11 S=125.604754 <phi2>=0.115126 accept=0.704
+sample 12 S=97.155438 <phi2>=0.097135 accept=0.650
+sample 13 S=92.470153 <phi2>=0.092681 accept=0.675
+sample 14 S=120.806574 <phi2>=0.123063 accept=0.658
+sample 15 S=109.296819 <phi2>=0.115881 accept=0.687
+sample 16 S=144.989183 <phi2>=0.149481 accept=0.679
+sample 17 S=128.482847 <phi2>=0.126985 accept=0.741
+sample 18 S=118.829145 <phi2>=0.138201 accept=0.683
+sample 19 S=140.692662 <phi2>=0.154531 accept=0.695
+sample 20 S=136.778331 <phi2>=0.135638 accept=0.691
+sample 21 S=108.790567 <phi2>=0.098231 accept=0.708
+sample 22 S=146.953685 <phi2>=0.135217 accept=0.704
+sample 23 S=133.972203 <phi2>=0.136761 accept=0.671
+sample 24 S=132.824759 <phi2>=0.117112 accept=0.687
+sample 25 S=122.836986 <phi2>=0.109476 accept=0.687
+sample 26 S=108.681899 <phi2>=0.106384 accept=0.691
+sample 27 S=126.234262 <phi2>=0.117335 accept=0.691
+sample 28 S=126.577211 <phi2>=0.127919 accept=0.737
+sample 29 S=113.616741 <phi2>=0.109053 accept=0.720
+sample 30 S=113.807599 <phi2>=0.097729 accept=0.712
+sample 31 S=101.977279 <phi2>=0.094474 accept=0.700
+sample 32 S=101.572704 <phi2>=0.099890 accept=0.679
+sample 33 S=145.333688 <phi2>=0.129104 accept=0.691
+sample 34 S=130.642467 <phi2>=0.127397 accept=0.733
+sample 35 S=124.291760 <phi2>=0.113335 accept=0.728
+sample 36 S=117.820281 <phi2>=0.103816 accept=0.683
+sample 37 S=132.556638 <phi2>=0.124442 accept=0.642
+sample 38 S=126.470999 <phi2>=0.117947 accept=0.695
+sample 39 S=103.785568 <phi2>=0.095905 accept=0.679
+sample 40 S=113.551328 <phi2>=0.102562 accept=0.708
+sample 41 S=129.887262 <phi2>=0.124487 accept=0.675
+sample 42 S=118.810446 <phi2>=0.114893 accept=0.720
+sample 43 S=103.571956 <phi2>=0.103483 accept=0.720
+sample 44 S=119.269333 <phi2>=0.113725 accept=0.671
+sample 45 S=126.889607 <phi2>=0.117932 accept=0.695
+sample 46 S=109.451791 <phi2>=0.104227 accept=0.737
+sample 47 S=118.407523 <phi2>=0.108556 accept=0.695
+sample 48 S=129.136160 <phi2>=0.117003 accept=0.683
+sample 49 S=133.455799 <phi2>=0.133451 accept=0.667
+sample 50 S=106.520291 <phi2>=0.104714 accept=0.737
+sample 51 S=120.469524 <phi2>=0.112404 accept=0.683
+sample 52 S=110.243714 <phi2>=0.109333 accept=0.753
+sample 53 S=114.205826 <phi2>=0.099254 accept=0.737
+sample 54 S=111.211148 <phi2>=0.104084 accept=0.733
+sample 55 S=136.882114 <phi2>=0.133415 accept=0.712
+sample 56 S=128.208925 <phi2>=0.123443 accept=0.733
+sample 57 S=140.405911 <phi2>=0.122615 accept=0.724
+sample 58 S=131.627099 <phi2>=0.114905 accept=0.720
+sample 59 S=119.837318 <phi2>=0.113018 accept=0.691
+sample 60 S=132.984654 <phi2>=0.125272 accept=0.691
+sample 61 S=117.734659 <phi2>=0.111308 accept=0.675
+sample 62 S=127.579214 <phi2>=0.112962 accept=0.667
+sample 63 S=111.537601 <phi2>=0.109868 accept=0.695
+sample 64 S=118.796402 <phi2>=0.112597 accept=0.695
+sample 65 S=118.362345 <phi2>=0.108577 accept=0.700
+sample 66 S=101.749120 <phi2>=0.102003 accept=0.654
+sample 67 S=125.044218 <phi2>=0.117511 accept=0.675
+sample 68 S=105.133465 <phi2>=0.106363 accept=0.716
+sample 69 S=125.616141 <phi2>=0.120696 accept=0.683
+sample 70 S=124.561923 <phi2>=0.129089 accept=0.683
+sample 71 S=117.350958 <phi2>=0.123866 accept=0.712
+sample 72 S=118.589714 <phi2>=0.126848 accept=0.712
+sample 73 S=115.590441 <phi2>=0.107522 accept=0.700
+sample 74 S=114.542952 <phi2>=0.103109 accept=0.642
+sample 75 S=140.546170 <phi2>=0.126949 accept=0.687
+sample 76 S=116.306803 <phi2>=0.113923 accept=0.663
+sample 77 S=98.134919 <phi2>=0.097248 accept=0.658
+sample 78 S=120.996374 <phi2>=0.118799 accept=0.695
+sample 79 S=139.491321 <phi2>=0.128350 accept=0.671
+sample 80 S=115.736657 <phi2>=0.108968 accept=0.765
+sample 81 S=116.300105 <phi2>=0.105771 accept=0.675
+sample 82 S=110.144459 <phi2>=0.107004 accept=0.646
+sample 83 S=122.332240 <phi2>=0.110596 accept=0.687
+sample 84 S=93.707963 <phi2>=0.094729 accept=0.741
+sample 85 S=107.443895 <phi2>=0.103299 accept=0.671
+sample 86 S=126.842290 <phi2>=0.116700 accept=0.683
+sample 87 S=137.865017 <phi2>=0.127351 accept=0.605
+sample 88 S=111.420780 <phi2>=0.101063 accept=0.733
+sample 89 S=113.111550 <phi2>=0.099950 accept=0.745
+sample 90 S=123.882222 <phi2>=0.104567 accept=0.626
+sample 91 S=109.184683 <phi2>=0.108158 accept=0.728
+sample 92 S=118.002992 <phi2>=0.113171 accept=0.675
+sample 93 S=126.817111 <phi2>=0.121623 accept=0.741
+sample 94 S=128.173672 <phi2>=0.120273 accept=0.708
+sample 95 S=110.489404 <phi2>=0.105729 accept=0.737
+sample 96 S=113.236598 <phi2>=0.123894 accept=0.675
+sample 97 S=116.193520 <phi2>=0.155836 accept=0.658
+sample 98 S=120.950527 <phi2>=0.158930 accept=0.691
+sample 99 S=133.015493 <phi2>=0.150825 accept=0.720
+sample 100 S=119.782257 <phi2>=0.133015 accept=0.617
+sample 101 S=119.690990 <phi2>=0.138635 accept=0.613
+sample 102 S=135.847772 <phi2>=0.158891 accept=0.675
+sample 103 S=117.156724 <phi2>=0.138606 accept=0.712
+sample 104 S=124.257213 <phi2>=0.134091 accept=0.733
+sample 105 S=99.155455 <phi2>=0.112140 accept=0.671
+sample 106 S=117.965469 <phi2>=0.112882 accept=0.724
+sample 107 S=111.112882 <phi2>=0.109635 accept=0.757
+sample 108 S=127.569650 <phi2>=0.133358 accept=0.683
+sample 109 S=97.311878 <phi2>=0.094112 accept=0.654
+sample 110 S=94.819804 <phi2>=0.087845 accept=0.733
+sample 111 S=114.615889 <phi2>=0.101283 accept=0.679
+sample 112 S=112.110913 <phi2>=0.098856 accept=0.691
+sample 113 S=111.589904 <phi2>=0.103001 accept=0.745
+sample 114 S=118.655391 <phi2>=0.112709 accept=0.675
+sample 115 S=122.648433 <phi2>=0.115552 accept=0.671
+sample 116 S=117.172103 <phi2>=0.106930 accept=0.679
+sample 117 S=121.988422 <phi2>=0.115419 accept=0.700
+sample 118 S=141.946065 <phi2>=0.126375 accept=0.733
+sample 119 S=109.528399 <phi2>=0.097064 accept=0.724
+sample 120 S=112.402877 <phi2>=0.105857 accept=0.720
+sample 121 S=123.320145 <phi2>=0.110753 accept=0.724
+sample 122 S=129.323203 <phi2>=0.111477 accept=0.741
+sample 123 S=112.057403 <phi2>=0.106537 accept=0.724
+sample 124 S=123.533759 <phi2>=0.112662 accept=0.675
+sample 125 S=123.104755 <phi2>=0.118336 accept=0.749
+sample 126 S=112.611794 <phi2>=0.106298 accept=0.712
+sample 127 S=149.221225 <phi2>=0.146542 accept=0.650
+sample 128 S=135.232557 <phi2>=0.131912 accept=0.704
+sample 129 S=125.478364 <phi2>=0.117502 accept=0.654
+sample 130 S=126.519468 <phi2>=0.121450 accept=0.737
+sample 131 S=136.637485 <phi2>=0.130886 accept=0.724
+sample 132 S=124.454693 <phi2>=0.124073 accept=0.720
+sample 133 S=136.869277 <phi2>=0.130756 accept=0.737
+sample 134 S=133.937896 <phi2>=0.120881 accept=0.724
+sample 135 S=106.599077 <phi2>=0.092793 accept=0.708
+sample 136 S=117.325562 <phi2>=0.103633 accept=0.749
+sample 137 S=116.480764 <phi2>=0.106776 accept=0.704
+sample 138 S=119.155806 <phi2>=0.102633 accept=0.695
+sample 139 S=106.277944 <phi2>=0.093932 accept=0.695
+sample 140 S=100.705763 <phi2>=0.097912 accept=0.728
+sample 141 S=135.195232 <phi2>=0.147066 accept=0.695
+sample 142 S=144.367858 <phi2>=0.140426 accept=0.691
+sample 143 S=120.138550 <phi2>=0.134171 accept=0.675
+sample 144 S=145.788441 <phi2>=0.158690 accept=0.663
+sample 145 S=128.962662 <phi2>=0.150231 accept=0.716
+sample 146 S=123.408469 <phi2>=0.135682 accept=0.708
+sample 147 S=113.601395 <phi2>=0.117779 accept=0.724
+sample 148 S=103.043358 <phi2>=0.103598 accept=0.708
+sample 149 S=128.616565 <phi2>=0.132834 accept=0.675
+sample 150 S=136.271928 <phi2>=0.128532 accept=0.704
+sample 151 S=141.601419 <phi2>=0.127422 accept=0.704
+sample 152 S=126.558183 <phi2>=0.110077 accept=0.617
+sample 153 S=110.832627 <phi2>=0.105490 accept=0.695
+sample 154 S=121.031372 <phi2>=0.103127 accept=0.687
+sample 155 S=129.321309 <phi2>=0.118172 accept=0.646
+sample 156 S=123.323104 <phi2>=0.118244 accept=0.728
+sample 157 S=128.280203 <phi2>=0.126597 accept=0.741
+sample 158 S=112.807616 <phi2>=0.115505 accept=0.646
+sample 159 S=130.068771 <phi2>=0.120275 accept=0.708
+sample 160 S=103.585283 <phi2>=0.101943 accept=0.704
+sample 161 S=109.485511 <phi2>=0.110017 accept=0.708
+sample 162 S=132.657803 <phi2>=0.120096 accept=0.737
+sample 163 S=122.251913 <phi2>=0.117271 accept=0.663
+sample 164 S=116.152597 <phi2>=0.118777 accept=0.663
+sample 165 S=122.365374 <phi2>=0.126577 accept=0.658
+sample 166 S=135.528415 <phi2>=0.131135 accept=0.741
+sample 167 S=110.584853 <phi2>=0.114745 accept=0.745
+sample 168 S=114.972036 <phi2>=0.115937 accept=0.716
+sample 169 S=130.754622 <phi2>=0.142652 accept=0.634
+sample 170 S=102.001399 <phi2>=0.095560 accept=0.667
+sample 171 S=128.427543 <phi2>=0.119548 accept=0.774
+sample 172 S=129.615482 <phi2>=0.120518 accept=0.650
+sample 173 S=115.781642 <phi2>=0.107017 accept=0.728
+sample 174 S=126.752304 <phi2>=0.141334 accept=0.683
+sample 175 S=121.151079 <phi2>=0.153431 accept=0.708
+sample 176 S=131.062925 <phi2>=0.129961 accept=0.671
+sample 177 S=122.749168 <phi2>=0.134154 accept=0.720
+sample 178 S=118.102059 <phi2>=0.118839 accept=0.683
+sample 179 S=124.063423 <phi2>=0.115087 accept=0.691
+sample 180 S=124.513152 <phi2>=0.114147 accept=0.683
+sample 181 S=135.929263 <phi2>=0.132741 accept=0.642
+sample 182 S=108.692665 <phi2>=0.099667 accept=0.663
+sample 183 S=130.032198 <phi2>=0.124652 accept=0.745
+sample 184 S=119.775882 <phi2>=0.120948 accept=0.712
+sample 185 S=127.317894 <phi2>=0.114054 accept=0.691
+sample 186 S=140.754920 <phi2>=0.139792 accept=0.667
+sample 187 S=114.968919 <phi2>=0.099669 accept=0.687
+sample 188 S=111.438482 <phi2>=0.108210 accept=0.700
+sample 189 S=126.243542 <phi2>=0.112265 accept=0.687
+sample 190 S=117.062388 <phi2>=0.106503 accept=0.700
+sample 191 S=126.356208 <phi2>=0.121543 accept=0.700
+sample 192 S=134.031175 <phi2>=0.121442 accept=0.691
+sample 193 S=129.983090 <phi2>=0.114065 accept=0.700
+sample 194 S=114.989467 <phi2>=0.112276 accept=0.691
+sample 195 S=105.803058 <phi2>=0.095562 accept=0.708
+sample 196 S=118.723979 <phi2>=0.113180 accept=0.745
+sample 197 S=139.774660 <phi2>=0.133934 accept=0.728
+sample 198 S=94.378675 <phi2>=0.095272 accept=0.663
+sample 199 S=114.232861 <phi2>=0.103421 accept=0.663
+sample 200 S=126.625010 <phi2>=0.122715 accept=0.679
+sample 201 S=124.237017 <phi2>=0.119176 accept=0.708
+sample 202 S=117.982355 <phi2>=0.125100 accept=0.737
+sample 203 S=135.865913 <phi2>=0.149770 accept=0.679
+sample 204 S=123.227275 <phi2>=0.151715 accept=0.650
+sample 205 S=126.483169 <phi2>=0.129309 accept=0.675
+sample 206 S=121.689164 <phi2>=0.161563 accept=0.671
+sample 207 S=130.351015 <phi2>=0.149678 accept=0.675
+sample 208 S=100.397499 <phi2>=0.132491 accept=0.691
+sample 209 S=130.295537 <phi2>=0.145319 accept=0.712
+sample 210 S=126.773829 <phi2>=0.128532 accept=0.724
+sample 211 S=119.250216 <phi2>=0.130610 accept=0.700
+sample 212 S=104.102163 <phi2>=0.100434 accept=0.704
+sample 213 S=151.651734 <phi2>=0.156796 accept=0.782
+sample 214 S=119.545827 <phi2>=0.124296 accept=0.691
+sample 215 S=119.916151 <phi2>=0.116336 accept=0.667
+sample 216 S=114.375817 <phi2>=0.099999 accept=0.654
+sample 217 S=115.143286 <phi2>=0.106386 accept=0.679
+sample 218 S=121.992219 <phi2>=0.113514 accept=0.650
+sample 219 S=115.812753 <phi2>=0.112454 accept=0.708
+sample 220 S=115.515121 <phi2>=0.115000 accept=0.695
+sample 221 S=128.124500 <phi2>=0.127539 accept=0.712
+sample 222 S=123.275801 <phi2>=0.124686 accept=0.708
+sample 223 S=119.894484 <phi2>=0.136237 accept=0.683
+sample 224 S=127.247403 <phi2>=0.126790 accept=0.712
+sample 225 S=140.144722 <phi2>=0.156307 accept=0.650
+sample 226 S=129.603936 <phi2>=0.135745 accept=0.687
+sample 227 S=124.732021 <phi2>=0.127755 accept=0.728
+sample 228 S=117.153386 <phi2>=0.111123 accept=0.716
+sample 229 S=129.168366 <phi2>=0.114092 accept=0.654
+sample 230 S=128.312975 <phi2>=0.121037 accept=0.704
+sample 231 S=114.636492 <phi2>=0.111490 accept=0.704
+sample 232 S=120.518525 <phi2>=0.108925 accept=0.745
+sample 233 S=128.419119 <phi2>=0.119576 accept=0.638
+sample 234 S=105.244609 <phi2>=0.099072 accept=0.683
+sample 235 S=114.962523 <phi2>=0.127489 accept=0.691
+sample 236 S=121.971335 <phi2>=0.125465 accept=0.708
+sample 237 S=111.145196 <phi2>=0.118332 accept=0.679
+sample 238 S=121.559041 <phi2>=0.124779 accept=0.720
+sample 239 S=110.285117 <phi2>=0.104801 accept=0.695
+sample 240 S=104.595950 <phi2>=0.097065 accept=0.695
+sample 241 S=133.560798 <phi2>=0.117394 accept=0.642
+sample 242 S=112.173493 <phi2>=0.103218 accept=0.716
+sample 243 S=101.365180 <phi2>=0.100224 accept=0.749
+sample 244 S=110.690827 <phi2>=0.113314 accept=0.667
+sample 245 S=125.261040 <phi2>=0.148510 accept=0.704
+sample 246 S=135.879029 <phi2>=0.154113 accept=0.720
+sample 247 S=137.279152 <phi2>=0.181436 accept=0.708
+sample 248 S=111.362085 <phi2>=0.117779 accept=0.679
+sample 249 S=121.358666 <phi2>=0.119239 accept=0.658
+sample 250 S=144.865283 <phi2>=0.135488 accept=0.658
+sample 251 S=128.246945 <phi2>=0.111881 accept=0.716
+sample 252 S=129.024017 <phi2>=0.114872 accept=0.728
+sample 253 S=123.814828 <phi2>=0.112185 accept=0.683
+sample 254 S=106.008255 <phi2>=0.088342 accept=0.683
+sample 255 S=99.320565 <phi2>=0.088982 accept=0.687
+sample 256 S=107.893951 <phi2>=0.105510 accept=0.658
+sample 257 S=123.696594 <phi2>=0.112249 accept=0.683
+sample 258 S=109.795004 <phi2>=0.102262 accept=0.695
+sample 259 S=117.542121 <phi2>=0.121621 accept=0.695
+sample 260 S=107.683965 <phi2>=0.107192 accept=0.737
+sample 261 S=111.257783 <phi2>=0.144151 accept=0.716
+sample 262 S=121.689288 <phi2>=0.137545 accept=0.720
+sample 263 S=134.834184 <phi2>=0.143024 accept=0.708
+sample 264 S=120.681275 <phi2>=0.128235 accept=0.737
+sample 265 S=110.394647 <phi2>=0.123295 accept=0.691
+sample 266 S=137.622386 <phi2>=0.147981 accept=0.695
+sample 267 S=137.642849 <phi2>=0.147411 accept=0.733
+sample 268 S=129.710238 <phi2>=0.138712 accept=0.663
+sample 269 S=101.766849 <phi2>=0.100395 accept=0.650
+sample 270 S=121.601286 <phi2>=0.111970 accept=0.679
+sample 271 S=143.927219 <phi2>=0.142000 accept=0.671
+sample 272 S=134.555407 <phi2>=0.118720 accept=0.687
+sample 273 S=111.231004 <phi2>=0.101667 accept=0.687
+sample 274 S=129.609368 <phi2>=0.126475 accept=0.737
+sample 275 S=121.799030 <phi2>=0.112753 accept=0.737
+sample 276 S=136.344548 <phi2>=0.146715 accept=0.679
+sample 277 S=130.446453 <phi2>=0.141507 accept=0.646
+sample 278 S=124.994620 <phi2>=0.147116 accept=0.712
+sample 279 S=115.058042 <phi2>=0.152262 accept=0.716
+sample 280 S=105.974012 <phi2>=0.141041 accept=0.650
+sample 281 S=118.489580 <phi2>=0.144897 accept=0.675
+sample 282 S=127.727116 <phi2>=0.144714 accept=0.757
+sample 283 S=127.299413 <phi2>=0.119000 accept=0.712
+sample 284 S=107.137118 <phi2>=0.101230 accept=0.716
+sample 285 S=107.955294 <phi2>=0.099910 accept=0.716
+sample 286 S=113.836205 <phi2>=0.105937 accept=0.700
+sample 287 S=122.339921 <phi2>=0.110236 accept=0.671
+sample 288 S=113.527890 <phi2>=0.109055 accept=0.728
+sample 289 S=122.050765 <phi2>=0.118790 accept=0.695
+sample 290 S=144.902392 <phi2>=0.140558 accept=0.753
+sample 291 S=124.949000 <phi2>=0.109312 accept=0.687
+sample 292 S=136.718938 <phi2>=0.120972 accept=0.704
+sample 293 S=118.474816 <phi2>=0.112914 accept=0.708
+sample 294 S=125.695977 <phi2>=0.114561 accept=0.691
+sample 295 S=125.968237 <phi2>=0.111714 accept=0.708
+sample 296 S=108.331104 <phi2>=0.123941 accept=0.634
+sample 297 S=123.487618 <phi2>=0.134779 accept=0.704
+sample 298 S=110.219395 <phi2>=0.122913 accept=0.737
+sample 299 S=123.683752 <phi2>=0.117447 accept=0.720
+sample 300 S=126.554840 <phi2>=0.112690 accept=0.695
+sample 301 S=106.453037 <phi2>=0.112880 accept=0.741
+sample 302 S=115.405725 <phi2>=0.122808 accept=0.712
+sample 303 S=136.272578 <phi2>=0.152775 accept=0.737
+sample 304 S=142.729987 <phi2>=0.167371 accept=0.691
+sample 305 S=124.347103 <phi2>=0.174932 accept=0.712
+sample 306 S=112.879975 <phi2>=0.134468 accept=0.733
+sample 307 S=111.520713 <phi2>=0.129638 accept=0.733
+sample 308 S=140.705392 <phi2>=0.155653 accept=0.716
+sample 309 S=137.326397 <phi2>=0.130253 accept=0.667
+sample 310 S=121.639421 <phi2>=0.113683 accept=0.741
+sample 311 S=133.334976 <phi2>=0.123686 accept=0.700
+sample 312 S=117.529482 <phi2>=0.113268 accept=0.691
+sample 313 S=120.444811 <phi2>=0.112301 accept=0.724
+sample 314 S=113.474054 <phi2>=0.113305 accept=0.675
+sample 315 S=111.551829 <phi2>=0.107574 accept=0.737
+sample 316 S=118.502671 <phi2>=0.108262 accept=0.720
+sample 317 S=107.258426 <phi2>=0.104553 accept=0.683
+sample 318 S=110.064125 <phi2>=0.101138 accept=0.626
+sample 319 S=100.055486 <phi2>=0.091567 accept=0.733
+sample 320 S=124.433687 <phi2>=0.111284 accept=0.724
+sample 321 S=110.022727 <phi2>=0.104786 accept=0.733
+sample 322 S=109.441554 <phi2>=0.101936 accept=0.691
+sample 323 S=136.986093 <phi2>=0.126777 accept=0.687
+sample 324 S=134.384142 <phi2>=0.122041 accept=0.712
+sample 325 S=119.398104 <phi2>=0.104827 accept=0.720
+sample 326 S=113.492891 <phi2>=0.107645 accept=0.716
+sample 327 S=98.930030 <phi2>=0.093724 accept=0.765
+sample 328 S=123.937544 <phi2>=0.129450 accept=0.700
+sample 329 S=101.070099 <phi2>=0.097690 accept=0.683
+sample 330 S=137.160309 <phi2>=0.147333 accept=0.700
+sample 331 S=115.340799 <phi2>=0.130281 accept=0.658
+sample 332 S=127.071386 <phi2>=0.137855 accept=0.741
+sample 333 S=107.325716 <phi2>=0.113449 accept=0.708
+sample 334 S=109.706554 <phi2>=0.120164 accept=0.675
+sample 335 S=123.284129 <phi2>=0.114638 accept=0.667
+sample 336 S=105.171062 <phi2>=0.097798 accept=0.724
+sample 337 S=123.400870 <phi2>=0.118864 accept=0.675
+sample 338 S=116.658883 <phi2>=0.106557 accept=0.704
+sample 339 S=112.273642 <phi2>=0.108474 accept=0.675
+sample 340 S=123.452640 <phi2>=0.109869 accept=0.650
+sample 341 S=122.582962 <phi2>=0.116927 accept=0.658
+sample 342 S=112.693254 <phi2>=0.101166 accept=0.720
+sample 343 S=107.445873 <phi2>=0.099919 accept=0.679
+sample 344 S=114.935878 <phi2>=0.100466 accept=0.679
+sample 345 S=107.774104 <phi2>=0.101183 accept=0.720
+sample 346 S=129.797975 <phi2>=0.117529 accept=0.654
+sample 347 S=131.782956 <phi2>=0.117436 accept=0.658
+sample 348 S=110.532174 <phi2>=0.103942 accept=0.724
+sample 349 S=108.146760 <phi2>=0.105228 accept=0.675
+sample 350 S=140.207077 <phi2>=0.130265 accept=0.733
+sample 351 S=112.110230 <phi2>=0.110872 accept=0.724
+sample 352 S=111.283932 <phi2>=0.112117 accept=0.704
+sample 353 S=110.533322 <phi2>=0.133911 accept=0.704
+sample 354 S=138.899370 <phi2>=0.186094 accept=0.667
+sample 355 S=126.875948 <phi2>=0.163966 accept=0.720
+sample 356 S=117.770336 <phi2>=0.145286 accept=0.708
+sample 357 S=103.399423 <phi2>=0.120775 accept=0.658
+sample 358 S=129.932460 <phi2>=0.129122 accept=0.642
+sample 359 S=121.056839 <phi2>=0.128799 accept=0.671
+sample 360 S=126.854912 <phi2>=0.166721 accept=0.704
+sample 361 S=122.298796 <phi2>=0.142693 accept=0.691
+sample 362 S=128.054670 <phi2>=0.171350 accept=0.728
+sample 363 S=114.525301 <phi2>=0.167656 accept=0.683
+sample 364 S=122.521762 <phi2>=0.140791 accept=0.687
+sample 365 S=108.934161 <phi2>=0.149438 accept=0.700
+sample 366 S=130.607802 <phi2>=0.155855 accept=0.708
+sample 367 S=123.047316 <phi2>=0.120947 accept=0.667
+sample 368 S=130.738879 <phi2>=0.118565 accept=0.700
+sample 369 S=122.291977 <phi2>=0.118251 accept=0.687
+sample 370 S=130.007663 <phi2>=0.111187 accept=0.683
+sample 371 S=108.174490 <phi2>=0.093248 accept=0.675
+sample 372 S=111.736974 <phi2>=0.103154 accept=0.728
+sample 373 S=123.124449 <phi2>=0.112560 accept=0.667
+sample 374 S=103.316717 <phi2>=0.099025 accept=0.658
+sample 375 S=113.646001 <phi2>=0.110243 accept=0.658
+sample 376 S=121.509404 <phi2>=0.115218 accept=0.757
+sample 377 S=102.685926 <phi2>=0.097196 accept=0.691
+sample 378 S=110.432367 <phi2>=0.101824 accept=0.700
+sample 379 S=115.821089 <phi2>=0.105577 accept=0.691
+sample 380 S=117.176392 <phi2>=0.107079 accept=0.728
+sample 381 S=115.724173 <phi2>=0.111409 accept=0.737
+sample 382 S=118.904599 <phi2>=0.116649 accept=0.741
+sample 383 S=119.018295 <phi2>=0.116933 accept=0.691
+sample 384 S=108.938920 <phi2>=0.103976 accept=0.691
+sample 385 S=127.804281 <phi2>=0.115603 accept=0.663
+sample 386 S=129.945269 <phi2>=0.115034 accept=0.704
+sample 387 S=100.655278 <phi2>=0.091456 accept=0.733
+sample 388 S=110.412625 <phi2>=0.095668 accept=0.687
+sample 389 S=112.497472 <phi2>=0.107367 accept=0.683
+sample 390 S=135.954358 <phi2>=0.130526 accept=0.679
+sample 391 S=138.944690 <phi2>=0.135957 accept=0.691
+sample 392 S=118.042508 <phi2>=0.121755 accept=0.712
+sample 393 S=108.518701 <phi2>=0.114253 accept=0.679
+sample 394 S=136.601822 <phi2>=0.136798 accept=0.712
+sample 395 S=124.452407 <phi2>=0.129378 accept=0.663
+sample 396 S=119.177000 <phi2>=0.112482 accept=0.733
+sample 397 S=96.904824 <phi2>=0.091711 accept=0.745
+sample 398 S=125.603813 <phi2>=0.113188 accept=0.695
+sample 399 S=111.970914 <phi2>=0.104955 accept=0.667
+sample 400 S=134.050578 <phi2>=0.126180 accept=0.634
+sample 401 S=113.301297 <phi2>=0.103727 accept=0.687
+sample 402 S=121.604088 <phi2>=0.112528 accept=0.691
+sample 403 S=119.162550 <phi2>=0.105994 accept=0.671
+sample 404 S=100.166220 <phi2>=0.094178 accept=0.675
+sample 405 S=119.166555 <phi2>=0.111255 accept=0.704
+sample 406 S=111.742986 <phi2>=0.108679 accept=0.667
+sample 407 S=117.975601 <phi2>=0.108087 accept=0.683
+sample 408 S=121.852584 <phi2>=0.137567 accept=0.679
+sample 409 S=128.483907 <phi2>=0.129993 accept=0.675
+sample 410 S=135.726950 <phi2>=0.166410 accept=0.691
+sample 411 S=118.104292 <phi2>=0.148609 accept=0.765
+sample 412 S=121.467986 <phi2>=0.132138 accept=0.695
+sample 413 S=150.708522 <phi2>=0.150298 accept=0.663
+sample 414 S=126.675553 <phi2>=0.169804 accept=0.716
+sample 415 S=129.952865 <phi2>=0.182826 accept=0.687
+sample 416 S=135.297479 <phi2>=0.171143 accept=0.654
+sample 417 S=110.770217 <phi2>=0.145723 accept=0.650
+sample 418 S=124.557392 <phi2>=0.124853 accept=0.667
+sample 419 S=136.822304 <phi2>=0.125051 accept=0.712
+sample 420 S=131.806768 <phi2>=0.114381 accept=0.679
+sample 421 S=117.365059 <phi2>=0.115036 accept=0.712
+sample 422 S=101.724518 <phi2>=0.097459 accept=0.671
+sample 423 S=125.755141 <phi2>=0.123119 accept=0.695
+sample 424 S=110.579743 <phi2>=0.105982 accept=0.761
+sample 425 S=103.423275 <phi2>=0.093081 accept=0.675
+sample 426 S=100.175173 <phi2>=0.091025 accept=0.663
+sample 427 S=118.748449 <phi2>=0.110389 accept=0.733
+sample 428 S=122.259112 <phi2>=0.114932 accept=0.691
+sample 429 S=124.437189 <phi2>=0.118950 accept=0.728
+sample 430 S=114.360042 <phi2>=0.110233 accept=0.654
+sample 431 S=114.833835 <phi2>=0.105122 accept=0.700
+sample 432 S=119.490058 <phi2>=0.100186 accept=0.712
+sample 433 S=119.573147 <phi2>=0.109458 accept=0.683
+sample 434 S=112.707577 <phi2>=0.100584 accept=0.708
+sample 435 S=158.689020 <phi2>=0.149077 accept=0.654
+sample 436 S=102.068413 <phi2>=0.087426 accept=0.679
+sample 437 S=132.115689 <phi2>=0.126961 accept=0.691
+sample 438 S=128.485911 <phi2>=0.125301 accept=0.737
+sample 439 S=127.118453 <phi2>=0.132625 accept=0.658
+sample 440 S=132.147681 <phi2>=0.142373 accept=0.704
+sample 441 S=110.699934 <phi2>=0.108715 accept=0.712
+sample 442 S=111.168372 <phi2>=0.101240 accept=0.683
+sample 443 S=120.593396 <phi2>=0.105336 accept=0.720
+sample 444 S=133.302636 <phi2>=0.122878 accept=0.712
+sample 445 S=123.816053 <phi2>=0.117320 accept=0.663
+sample 446 S=128.921204 <phi2>=0.122817 accept=0.658
+sample 447 S=121.318114 <phi2>=0.111667 accept=0.687
+sample 448 S=118.680289 <phi2>=0.113689 accept=0.691
+sample 449 S=103.968702 <phi2>=0.095768 accept=0.733
+sample 450 S=134.649314 <phi2>=0.128492 accept=0.691
+sample 451 S=122.918355 <phi2>=0.111805 accept=0.695
+sample 452 S=111.448139 <phi2>=0.103222 accept=0.720
+sample 453 S=128.313925 <phi2>=0.126424 accept=0.712
+sample 454 S=110.659101 <phi2>=0.101783 accept=0.675
+sample 455 S=118.350039 <phi2>=0.111162 accept=0.675
+sample 456 S=121.061004 <phi2>=0.124458 accept=0.691
+sample 457 S=136.412868 <phi2>=0.135817 accept=0.700
+sample 458 S=125.913654 <phi2>=0.123173 accept=0.687
+sample 459 S=138.767711 <phi2>=0.132690 accept=0.675
+sample 460 S=137.039639 <phi2>=0.126325 accept=0.646
+sample 461 S=129.594339 <phi2>=0.116122 accept=0.687
+sample 462 S=120.357742 <phi2>=0.116095 accept=0.663
+sample 463 S=120.057017 <phi2>=0.111511 accept=0.683
+sample 464 S=124.221813 <phi2>=0.118710 accept=0.733
+sample 465 S=123.751174 <phi2>=0.112206 accept=0.630
+sample 466 S=115.361166 <phi2>=0.108761 accept=0.704
+sample 467 S=126.447309 <phi2>=0.124016 accept=0.708
+sample 468 S=127.418538 <phi2>=0.127063 accept=0.695
+sample 469 S=124.199995 <phi2>=0.120608 accept=0.663
+sample 470 S=134.202013 <phi2>=0.120768 accept=0.716
+sample 471 S=124.975307 <phi2>=0.119540 accept=0.654
+sample 472 S=131.440251 <phi2>=0.122082 accept=0.778
+sample 473 S=103.007409 <phi2>=0.098745 accept=0.708
+sample 474 S=118.772226 <phi2>=0.113542 accept=0.720
+sample 475 S=120.533045 <phi2>=0.112285 accept=0.753
+sample 476 S=119.283389 <phi2>=0.110961 accept=0.761
+sample 477 S=124.170181 <phi2>=0.111185 accept=0.679
+sample 478 S=123.028803 <phi2>=0.112563 accept=0.654
+sample 479 S=124.148183 <phi2>=0.116609 accept=0.654
+sample 480 S=106.953228 <phi2>=0.094139 accept=0.712
+sample 481 S=114.215497 <phi2>=0.106026 accept=0.728
+sample 482 S=127.133564 <phi2>=0.114341 accept=0.737
+sample 483 S=102.261187 <phi2>=0.099546 accept=0.720
+sample 484 S=130.089659 <phi2>=0.124304 accept=0.687
+sample 485 S=117.762083 <phi2>=0.119370 accept=0.663
+sample 486 S=113.652431 <phi2>=0.109399 accept=0.691
+sample 487 S=119.497862 <phi2>=0.113106 accept=0.700
+sample 488 S=138.744274 <phi2>=0.128731 accept=0.737
+sample 489 S=123.748181 <phi2>=0.112496 accept=0.720
+sample 490 S=132.991546 <phi2>=0.123399 accept=0.630
+sample 491 S=119.112393 <phi2>=0.120152 accept=0.749
+sample 492 S=127.999779 <phi2>=0.109803 accept=0.691
+sample 493 S=115.775908 <phi2>=0.104928 accept=0.733
+sample 494 S=118.592580 <phi2>=0.108040 accept=0.679
+sample 495 S=115.200369 <phi2>=0.102386 accept=0.695
+sample 496 S=125.724807 <phi2>=0.111045 accept=0.695
+sample 497 S=145.174569 <phi2>=0.128985 accept=0.700
+sample 498 S=107.524938 <phi2>=0.100721 accept=0.667
+sample 499 S=102.984517 <phi2>=0.092671 accept=0.724
+sample 500 S=114.488280 <phi2>=0.110417 accept=0.770
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 0.5,
+  "lambda": 0.1,
+  "burnin": 1000,
+  "production_sweeps": 5000,
+  "samples": 500,
+  "mean_phi2": 0.11915008113020335,
+  "mean_phi4": 0.042253405200927636,
+  "mean_magnetization": -0.014788093367676499,
+  "binder_cumulant": -0.010963220225418402,
+  "mean_acceptance": 0.6964279835390947,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.9451107391432743e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 524
+}

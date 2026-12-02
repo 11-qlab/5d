@@ -1,0 +1,1369 @@
+==================================
+5D EXPERIMENT: m2_0.1_lambda_0.0
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.687
+burn-in 20/100 acceptance=0.712
+burn-in 30/100 acceptance=0.663
+burn-in 40/100 acceptance=0.658
+burn-in 50/100 acceptance=0.675
+burn-in 60/100 acceptance=0.765
+burn-in 70/100 acceptance=0.667
+burn-in 80/100 acceptance=0.724
+burn-in 90/100 acceptance=0.700
+burn-in 100/100 acceptance=0.720
+sample 1 S=116.684342 <phi2>=0.098845 accept=0.687
+sample 2 S=113.030437 <phi2>=0.091727 accept=0.737
+sample 3 S=117.964195 <phi2>=0.098497 accept=0.683
+sample 4 S=139.264101 <phi2>=0.115853 accept=0.667
+sample 5 S=120.832034 <phi2>=0.102054 accept=0.691
+sample 6 S=115.042801 <phi2>=0.097497 accept=0.704
+sample 7 S=111.804981 <phi2>=0.093894 accept=0.741
+sample 8 S=114.096757 <phi2>=0.097427 accept=0.675
+sample 9 S=122.386466 <phi2>=0.102116 accept=0.704
+sample 10 S=125.082745 <phi2>=0.104150 accept=0.687
+sample 11 S=93.292561 <phi2>=0.078983 accept=0.741
+sample 12 S=130.253276 <phi2>=0.109636 accept=0.745
+sample 13 S=119.939282 <phi2>=0.101346 accept=0.753
+sample 14 S=98.279316 <phi2>=0.082746 accept=0.733
+sample 15 S=113.922379 <phi2>=0.096010 accept=0.749
+sample 16 S=124.392745 <phi2>=0.102604 accept=0.708
+sample 17 S=152.481674 <phi2>=0.125272 accept=0.671
+sample 18 S=117.215717 <phi2>=0.099838 accept=0.667
+sample 19 S=124.454409 <phi2>=0.108611 accept=0.720
+sample 20 S=119.924717 <phi2>=0.103385 accept=0.695
+sample 21 S=118.868890 <phi2>=0.101309 accept=0.704
+sample 22 S=118.386484 <phi2>=0.105378 accept=0.704
+sample 23 S=124.818268 <phi2>=0.110397 accept=0.683
+sample 24 S=104.926320 <phi2>=0.095960 accept=0.741
+sample 25 S=115.208518 <phi2>=0.098345 accept=0.671
+sample 26 S=120.550552 <phi2>=0.101807 accept=0.712
+sample 27 S=104.296083 <phi2>=0.100046 accept=0.712
+sample 28 S=119.966635 <phi2>=0.118155 accept=0.708
+sample 29 S=129.602854 <phi2>=0.137502 accept=0.716
+sample 30 S=140.843073 <phi2>=0.139308 accept=0.691
+sample 31 S=119.638965 <phi2>=0.127867 accept=0.728
+sample 32 S=114.300892 <phi2>=0.150532 accept=0.679
+sample 33 S=111.050262 <phi2>=0.130840 accept=0.675
+sample 34 S=122.610851 <phi2>=0.174313 accept=0.679
+sample 35 S=114.508521 <phi2>=0.140188 accept=0.695
+sample 36 S=111.382095 <phi2>=0.114823 accept=0.741
+sample 37 S=125.391739 <phi2>=0.119600 accept=0.650
+sample 38 S=110.110221 <phi2>=0.105034 accept=0.687
+sample 39 S=127.550709 <phi2>=0.115700 accept=0.663
+sample 40 S=122.637567 <phi2>=0.112773 accept=0.646
+sample 41 S=128.874933 <phi2>=0.121798 accept=0.704
+sample 42 S=135.619260 <phi2>=0.119983 accept=0.679
+sample 43 S=99.437066 <phi2>=0.088342 accept=0.675
+sample 44 S=109.243977 <phi2>=0.094152 accept=0.687
+sample 45 S=111.500176 <phi2>=0.096700 accept=0.654
+sample 46 S=129.281015 <phi2>=0.113013 accept=0.708
+sample 47 S=101.655470 <phi2>=0.087779 accept=0.716
+sample 48 S=114.052739 <phi2>=0.103666 accept=0.663
+sample 49 S=113.684243 <phi2>=0.108090 accept=0.733
+sample 50 S=118.806487 <phi2>=0.114984 accept=0.704
+sample 51 S=124.830642 <phi2>=0.115680 accept=0.671
+sample 52 S=126.943814 <phi2>=0.120365 accept=0.716
+sample 53 S=117.733532 <phi2>=0.114346 accept=0.708
+sample 54 S=141.877323 <phi2>=0.128183 accept=0.741
+sample 55 S=118.193154 <phi2>=0.111343 accept=0.765
+sample 56 S=140.490273 <phi2>=0.132371 accept=0.720
+sample 57 S=116.733190 <phi2>=0.131123 accept=0.700
+sample 58 S=120.228349 <phi2>=0.138480 accept=0.663
+sample 59 S=129.791468 <phi2>=0.151254 accept=0.675
+sample 60 S=117.754093 <phi2>=0.139577 accept=0.733
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 0.1,
+  "lambda": 0.0,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.11235991636876802,
+  "mean_phi4": 0.0384943831254123,
+  "mean_magnetization": -0.08688355318438602,
+  "binder_cumulant": 0.146076897912799,
+  "mean_acceptance": 0.7008916323731139,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_0.1_lambda_0.1
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.687
+burn-in 20/100 acceptance=0.704
+burn-in 30/100 acceptance=0.700
+burn-in 40/100 acceptance=0.708
+burn-in 50/100 acceptance=0.671
+burn-in 60/100 acceptance=0.679
+burn-in 70/100 acceptance=0.634
+burn-in 80/100 acceptance=0.704
+burn-in 90/100 acceptance=0.679
+burn-in 100/100 acceptance=0.667
+sample 1 S=113.608336 <phi2>=0.110939 accept=0.704
+sample 2 S=105.288411 <phi2>=0.110745 accept=0.708
+sample 3 S=123.506616 <phi2>=0.116160 accept=0.745
+sample 4 S=135.187376 <phi2>=0.122781 accept=0.724
+sample 5 S=118.832058 <phi2>=0.103972 accept=0.733
+sample 6 S=120.851002 <phi2>=0.112479 accept=0.667
+sample 7 S=121.001743 <phi2>=0.112121 accept=0.720
+sample 8 S=128.144822 <phi2>=0.128636 accept=0.675
+sample 9 S=137.652155 <phi2>=0.130064 accept=0.663
+sample 10 S=134.849139 <phi2>=0.130109 accept=0.646
+sample 11 S=111.542954 <phi2>=0.105028 accept=0.720
+sample 12 S=118.707333 <phi2>=0.101806 accept=0.695
+sample 13 S=123.154995 <phi2>=0.105323 accept=0.716
+sample 14 S=122.824280 <phi2>=0.105834 accept=0.720
+sample 15 S=124.226527 <phi2>=0.109483 accept=0.733
+sample 16 S=123.801368 <phi2>=0.116743 accept=0.700
+sample 17 S=111.851335 <phi2>=0.102970 accept=0.679
+sample 18 S=127.271688 <phi2>=0.118665 accept=0.720
+sample 19 S=121.778309 <phi2>=0.104439 accept=0.708
+sample 20 S=124.455290 <phi2>=0.103948 accept=0.712
+sample 21 S=140.150441 <phi2>=0.115700 accept=0.671
+sample 22 S=104.948504 <phi2>=0.089470 accept=0.679
+sample 23 S=126.611219 <phi2>=0.105202 accept=0.675
+sample 24 S=113.415167 <phi2>=0.095498 accept=0.716
+sample 25 S=115.243449 <phi2>=0.100020 accept=0.720
+sample 26 S=121.200356 <phi2>=0.102811 accept=0.691
+sample 27 S=140.284136 <phi2>=0.122674 accept=0.708
+sample 28 S=109.713949 <phi2>=0.099941 accept=0.691
+sample 29 S=125.345545 <phi2>=0.112982 accept=0.724
+sample 30 S=109.058482 <phi2>=0.091531 accept=0.716
+sample 31 S=127.337621 <phi2>=0.106575 accept=0.708
+sample 32 S=100.327935 <phi2>=0.087071 accept=0.745
+sample 33 S=113.865727 <phi2>=0.096048 accept=0.667
+sample 34 S=125.317838 <phi2>=0.106664 accept=0.704
+sample 35 S=114.311973 <phi2>=0.101451 accept=0.737
+sample 36 S=110.251352 <phi2>=0.095672 accept=0.679
+sample 37 S=123.772537 <phi2>=0.105632 accept=0.741
+sample 38 S=101.615478 <phi2>=0.085918 accept=0.704
+sample 39 S=120.451382 <phi2>=0.101726 accept=0.654
+sample 40 S=131.539862 <phi2>=0.110279 accept=0.683
+sample 41 S=130.146132 <phi2>=0.115627 accept=0.704
+sample 42 S=110.858054 <phi2>=0.095402 accept=0.700
+sample 43 S=126.426684 <phi2>=0.108062 accept=0.642
+sample 44 S=134.763203 <phi2>=0.117575 accept=0.695
+sample 45 S=129.023733 <phi2>=0.115581 accept=0.687
+sample 46 S=125.744136 <phi2>=0.112952 accept=0.716
+sample 47 S=108.010434 <phi2>=0.093869 accept=0.724
+sample 48 S=113.220920 <phi2>=0.110247 accept=0.716
+sample 49 S=123.172844 <phi2>=0.136253 accept=0.712
+sample 50 S=130.362595 <phi2>=0.134071 accept=0.679
+sample 51 S=104.218183 <phi2>=0.110750 accept=0.708
+sample 52 S=119.956785 <phi2>=0.120449 accept=0.737
+sample 53 S=124.522694 <phi2>=0.126602 accept=0.753
+sample 54 S=126.800404 <phi2>=0.125755 accept=0.749
+sample 55 S=134.422527 <phi2>=0.123717 accept=0.733
+sample 56 S=121.070814 <phi2>=0.110509 accept=0.741
+sample 57 S=103.809719 <phi2>=0.113751 accept=0.671
+sample 58 S=121.187523 <phi2>=0.129447 accept=0.691
+sample 59 S=130.122980 <phi2>=0.122402 accept=0.695
+sample 60 S=116.847198 <phi2>=0.110949 accept=0.712
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 0.1,
+  "lambda": 0.1,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.11031795048816133,
+  "mean_phi4": 0.03606924388327839,
+  "mean_magnetization": -0.020465239250323248,
+  "binder_cumulant": 0.40816517571181,
+  "mean_acceptance": 0.7043895747599453,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_0.1_lambda_0.5
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.687
+burn-in 20/100 acceptance=0.704
+burn-in 30/100 acceptance=0.700
+burn-in 40/100 acceptance=0.708
+burn-in 50/100 acceptance=0.671
+burn-in 60/100 acceptance=0.679
+burn-in 70/100 acceptance=0.658
+burn-in 80/100 acceptance=0.761
+burn-in 90/100 acceptance=0.663
+burn-in 100/100 acceptance=0.700
+sample 1 S=106.312491 <phi2>=0.093770 accept=0.695
+sample 2 S=121.313605 <phi2>=0.114114 accept=0.679
+sample 3 S=123.517503 <phi2>=0.115579 accept=0.745
+sample 4 S=144.932127 <phi2>=0.127502 accept=0.700
+sample 5 S=103.089104 <phi2>=0.087803 accept=0.700
+sample 6 S=112.450512 <phi2>=0.094408 accept=0.720
+sample 7 S=122.627990 <phi2>=0.102371 accept=0.749
+sample 8 S=119.562463 <phi2>=0.111360 accept=0.638
+sample 9 S=107.066622 <phi2>=0.118297 accept=0.691
+sample 10 S=129.324429 <phi2>=0.125932 accept=0.708
+sample 11 S=109.307438 <phi2>=0.106428 accept=0.720
+sample 12 S=129.083836 <phi2>=0.130413 accept=0.716
+sample 13 S=124.731551 <phi2>=0.118271 accept=0.720
+sample 14 S=154.111306 <phi2>=0.150031 accept=0.667
+sample 15 S=138.838534 <phi2>=0.156287 accept=0.700
+sample 16 S=130.149979 <phi2>=0.150124 accept=0.737
+sample 17 S=142.893047 <phi2>=0.158096 accept=0.663
+sample 18 S=125.697078 <phi2>=0.147697 accept=0.753
+sample 19 S=130.496474 <phi2>=0.129699 accept=0.671
+sample 20 S=126.930710 <phi2>=0.119505 accept=0.708
+sample 21 S=112.728964 <phi2>=0.104825 accept=0.749
+sample 22 S=112.258099 <phi2>=0.098957 accept=0.691
+sample 23 S=105.583809 <phi2>=0.094095 accept=0.700
+sample 24 S=119.340053 <phi2>=0.101400 accept=0.728
+sample 25 S=133.939524 <phi2>=0.112794 accept=0.695
+sample 26 S=115.106229 <phi2>=0.097331 accept=0.683
+sample 27 S=125.868878 <phi2>=0.107979 accept=0.733
+sample 28 S=119.589383 <phi2>=0.100902 accept=0.712
+sample 29 S=121.129307 <phi2>=0.102528 accept=0.733
+sample 30 S=119.232728 <phi2>=0.100218 accept=0.745
+sample 31 S=108.022191 <phi2>=0.093151 accept=0.687
+sample 32 S=106.236586 <phi2>=0.091642 accept=0.704
+sample 33 S=128.569015 <phi2>=0.119041 accept=0.695
+sample 34 S=129.029929 <phi2>=0.119231 accept=0.671
+sample 35 S=113.988299 <phi2>=0.108615 accept=0.757
+sample 36 S=110.525830 <phi2>=0.115922 accept=0.695
+sample 37 S=121.523863 <phi2>=0.116533 accept=0.708
+sample 38 S=126.196543 <phi2>=0.117397 accept=0.700
+sample 39 S=136.860449 <phi2>=0.126585 accept=0.691
+sample 40 S=116.371633 <phi2>=0.104507 accept=0.720
+sample 41 S=122.015172 <phi2>=0.106822 accept=0.683
+sample 42 S=120.304639 <phi2>=0.106378 accept=0.671
+sample 43 S=128.612082 <phi2>=0.115696 accept=0.728
+sample 44 S=113.716926 <phi2>=0.097947 accept=0.671
+sample 45 S=146.474539 <phi2>=0.131719 accept=0.720
+sample 46 S=123.841325 <phi2>=0.111847 accept=0.720
+sample 47 S=137.577441 <phi2>=0.125378 accept=0.757
+sample 48 S=116.239234 <phi2>=0.103160 accept=0.650
+sample 49 S=146.294822 <phi2>=0.129176 accept=0.741
+sample 50 S=112.879295 <phi2>=0.099403 accept=0.691
+sample 51 S=113.869130 <phi2>=0.104956 accept=0.749
+sample 52 S=121.651679 <phi2>=0.103282 accept=0.695
+sample 53 S=112.947256 <phi2>=0.102631 accept=0.700
+sample 54 S=119.057527 <phi2>=0.102523 accept=0.737
+sample 55 S=112.140407 <phi2>=0.097179 accept=0.691
+sample 56 S=99.319178 <phi2>=0.083498 accept=0.765
+sample 57 S=121.697384 <phi2>=0.102287 accept=0.675
+sample 58 S=120.506638 <phi2>=0.102436 accept=0.704
+sample 59 S=120.303423 <phi2>=0.102454 accept=0.687
+sample 60 S=145.618917 <phi2>=0.124250 accept=0.737
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 0.1,
+  "lambda": 0.5,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.11240604057233633,
+  "mean_phi4": 0.03761624540268095,
+  "mean_magnetization": 0.08561197297737025,
+  "binder_cumulant": 0.32116744835690714,
+  "mean_acceptance": 0.7074759945130314,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_0.1_lambda_1.0
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.687
+burn-in 20/100 acceptance=0.704
+burn-in 30/100 acceptance=0.700
+burn-in 40/100 acceptance=0.708
+burn-in 50/100 acceptance=0.683
+burn-in 60/100 acceptance=0.609
+burn-in 70/100 acceptance=0.695
+burn-in 80/100 acceptance=0.708
+burn-in 90/100 acceptance=0.737
+burn-in 100/100 acceptance=0.695
+sample 1 S=115.768850 <phi2>=0.119140 accept=0.700
+sample 2 S=116.193477 <phi2>=0.138219 accept=0.683
+sample 3 S=138.000282 <phi2>=0.153771 accept=0.695
+sample 4 S=120.633729 <phi2>=0.129777 accept=0.704
+sample 5 S=115.383600 <phi2>=0.126175 accept=0.733
+sample 6 S=125.148409 <phi2>=0.135531 accept=0.720
+sample 7 S=120.051154 <phi2>=0.134149 accept=0.720
+sample 8 S=104.024559 <phi2>=0.136881 accept=0.650
+sample 9 S=103.818326 <phi2>=0.142997 accept=0.712
+sample 10 S=137.317636 <phi2>=0.144090 accept=0.663
+sample 11 S=130.813271 <phi2>=0.143455 accept=0.691
+sample 12 S=137.733259 <phi2>=0.148687 accept=0.691
+sample 13 S=126.007865 <phi2>=0.119528 accept=0.687
+sample 14 S=123.149952 <phi2>=0.132274 accept=0.741
+sample 15 S=134.339729 <phi2>=0.142369 accept=0.679
+sample 16 S=119.584594 <phi2>=0.124973 accept=0.695
+sample 17 S=135.883648 <phi2>=0.142556 accept=0.667
+sample 18 S=116.149681 <phi2>=0.116378 accept=0.683
+sample 19 S=130.764115 <phi2>=0.117014 accept=0.716
+sample 20 S=113.374154 <phi2>=0.099282 accept=0.716
+sample 21 S=106.563565 <phi2>=0.092103 accept=0.720
+sample 22 S=116.396218 <phi2>=0.096943 accept=0.691
+sample 23 S=106.583290 <phi2>=0.088858 accept=0.737
+sample 24 S=97.453892 <phi2>=0.081586 accept=0.733
+sample 25 S=101.545728 <phi2>=0.083141 accept=0.621
+sample 26 S=118.357366 <phi2>=0.097146 accept=0.704
+sample 27 S=134.420614 <phi2>=0.114431 accept=0.675
+sample 28 S=117.621967 <phi2>=0.102215 accept=0.716
+sample 29 S=132.767250 <phi2>=0.119993 accept=0.695
+sample 30 S=126.693321 <phi2>=0.111876 accept=0.650
+sample 31 S=119.554331 <phi2>=0.100279 accept=0.687
+sample 32 S=119.714707 <phi2>=0.097904 accept=0.774
+sample 33 S=115.092671 <phi2>=0.096589 accept=0.700
+sample 34 S=114.806433 <phi2>=0.093817 accept=0.700
+sample 35 S=118.213503 <phi2>=0.098532 accept=0.663
+sample 36 S=108.012608 <phi2>=0.092488 accept=0.671
+sample 37 S=123.867967 <phi2>=0.104795 accept=0.737
+sample 38 S=96.743403 <phi2>=0.079960 accept=0.691
+sample 39 S=135.879566 <phi2>=0.111855 accept=0.667
+sample 40 S=119.958345 <phi2>=0.101192 accept=0.691
+sample 41 S=132.852668 <phi2>=0.110665 accept=0.753
+sample 42 S=121.770561 <phi2>=0.105683 accept=0.658
+sample 43 S=118.056921 <phi2>=0.103467 accept=0.675
+sample 44 S=126.866171 <phi2>=0.106356 accept=0.663
+sample 45 S=129.220398 <phi2>=0.108359 accept=0.691
+sample 46 S=142.668214 <phi2>=0.119269 accept=0.663
+sample 47 S=122.873283 <phi2>=0.103240 accept=0.691
+sample 48 S=121.930092 <phi2>=0.101498 accept=0.716
+sample 49 S=122.842561 <phi2>=0.104448 accept=0.679
+sample 50 S=130.383487 <phi2>=0.111128 accept=0.687
+sample 51 S=115.834417 <phi2>=0.097197 accept=0.724
+sample 52 S=140.826292 <phi2>=0.120309 accept=0.728
+sample 53 S=141.481625 <phi2>=0.120308 accept=0.708
+sample 54 S=116.809220 <phi2>=0.097379 accept=0.774
+sample 55 S=117.001038 <phi2>=0.099647 accept=0.753
+sample 56 S=119.372520 <phi2>=0.101222 accept=0.728
+sample 57 S=120.309548 <phi2>=0.100354 accept=0.687
+sample 58 S=129.172858 <phi2>=0.109236 accept=0.638
+sample 59 S=125.445673 <phi2>=0.104525 accept=0.745
+sample 60 S=149.037302 <phi2>=0.122267 accept=0.745
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 0.1,
+  "lambda": 1.0,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.11265844970607801,
+  "mean_phi4": 0.03757593809252764,
+  "mean_magnetization": 0.05285094679188185,
+  "binder_cumulant": 0.01044484588395278,
+  "mean_acceptance": 0.6995884773662551,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_0.5_lambda_0.0
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.691
+burn-in 20/100 acceptance=0.737
+burn-in 30/100 acceptance=0.667
+burn-in 40/100 acceptance=0.700
+burn-in 50/100 acceptance=0.667
+burn-in 60/100 acceptance=0.708
+burn-in 70/100 acceptance=0.720
+burn-in 80/100 acceptance=0.708
+burn-in 90/100 acceptance=0.687
+burn-in 100/100 acceptance=0.687
+sample 1 S=122.692078 <phi2>=0.101263 accept=0.691
+sample 2 S=107.232889 <phi2>=0.087703 accept=0.700
+sample 3 S=108.722392 <phi2>=0.089084 accept=0.765
+sample 4 S=139.843153 <phi2>=0.113129 accept=0.695
+sample 5 S=119.867295 <phi2>=0.101215 accept=0.733
+sample 6 S=130.978786 <phi2>=0.108709 accept=0.720
+sample 7 S=121.826212 <phi2>=0.100207 accept=0.728
+sample 8 S=107.302564 <phi2>=0.091073 accept=0.708
+sample 9 S=115.176581 <phi2>=0.097152 accept=0.733
+sample 10 S=145.125849 <phi2>=0.121905 accept=0.687
+sample 11 S=114.164014 <phi2>=0.096435 accept=0.671
+sample 12 S=106.712213 <phi2>=0.094613 accept=0.704
+sample 13 S=118.020225 <phi2>=0.109444 accept=0.700
+sample 14 S=112.915192 <phi2>=0.102379 accept=0.700
+sample 15 S=121.045698 <phi2>=0.105582 accept=0.675
+sample 16 S=148.890524 <phi2>=0.133848 accept=0.745
+sample 17 S=127.996729 <phi2>=0.110121 accept=0.753
+sample 18 S=92.245421 <phi2>=0.089601 accept=0.733
+sample 19 S=112.709755 <phi2>=0.126501 accept=0.683
+sample 20 S=121.356977 <phi2>=0.144520 accept=0.712
+sample 21 S=127.532957 <phi2>=0.148213 accept=0.720
+sample 22 S=136.691497 <phi2>=0.167015 accept=0.658
+sample 23 S=120.948808 <phi2>=0.131853 accept=0.671
+sample 24 S=125.740149 <phi2>=0.136698 accept=0.695
+sample 25 S=133.185812 <phi2>=0.149106 accept=0.704
+sample 26 S=146.973824 <phi2>=0.163276 accept=0.675
+sample 27 S=129.375841 <phi2>=0.172640 accept=0.683
+sample 28 S=115.448976 <phi2>=0.163171 accept=0.708
+sample 29 S=129.603035 <phi2>=0.179282 accept=0.720
+sample 30 S=113.887508 <phi2>=0.155782 accept=0.741
+sample 31 S=126.725128 <phi2>=0.152412 accept=0.704
+sample 32 S=97.470324 <phi2>=0.127284 accept=0.708
+sample 33 S=124.574993 <phi2>=0.121247 accept=0.704
+sample 34 S=131.744994 <phi2>=0.121774 accept=0.695
+sample 35 S=144.007092 <phi2>=0.140767 accept=0.675
+sample 36 S=140.176281 <phi2>=0.136923 accept=0.597
+sample 37 S=130.400272 <phi2>=0.122487 accept=0.708
+sample 38 S=146.385436 <phi2>=0.141653 accept=0.704
+sample 39 S=144.600109 <phi2>=0.146432 accept=0.658
+sample 40 S=127.770802 <phi2>=0.133660 accept=0.700
+sample 41 S=133.987916 <phi2>=0.121463 accept=0.712
+sample 42 S=139.647466 <phi2>=0.126254 accept=0.667
+sample 43 S=110.591350 <phi2>=0.099418 accept=0.708
+sample 44 S=125.718899 <phi2>=0.112512 accept=0.720
+sample 45 S=115.074065 <phi2>=0.104564 accept=0.691
+sample 46 S=121.723081 <phi2>=0.109755 accept=0.716
+sample 47 S=122.898979 <phi2>=0.109476 accept=0.695
+sample 48 S=125.217843 <phi2>=0.112271 accept=0.691
+sample 49 S=115.691352 <phi2>=0.097276 accept=0.720
+sample 50 S=126.838891 <phi2>=0.112170 accept=0.683
+sample 51 S=105.469710 <phi2>=0.102003 accept=0.691
+sample 52 S=123.654353 <phi2>=0.115388 accept=0.704
+sample 53 S=126.807737 <phi2>=0.109870 accept=0.704
+sample 54 S=128.208605 <phi2>=0.109059 accept=0.733
+sample 55 S=123.193691 <phi2>=0.105110 accept=0.737
+sample 56 S=123.303739 <phi2>=0.105247 accept=0.704
+sample 57 S=113.917518 <phi2>=0.097816 accept=0.728
+sample 58 S=115.631728 <phi2>=0.099867 accept=0.683
+sample 59 S=120.073905 <phi2>=0.102940 accept=0.691
+sample 60 S=120.966311 <phi2>=0.104036 accept=0.708
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 0.5,
+  "lambda": 0.0,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.11987752786279438,
+  "mean_phi4": 0.043176630061000476,
+  "mean_magnetization": -0.10732874020350183,
+  "binder_cumulant": 0.25141374647365766,
+  "mean_acceptance": 0.7024691358024692,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_0.5_lambda_0.1
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.691
+burn-in 20/100 acceptance=0.737
+burn-in 30/100 acceptance=0.667
+burn-in 40/100 acceptance=0.700
+burn-in 50/100 acceptance=0.667
+burn-in 60/100 acceptance=0.708
+burn-in 70/100 acceptance=0.720
+burn-in 80/100 acceptance=0.708
+burn-in 90/100 acceptance=0.749
+burn-in 100/100 acceptance=0.691
+sample 1 S=120.834091 <phi2>=0.101270 accept=0.716
+sample 2 S=120.840641 <phi2>=0.115865 accept=0.712
+sample 3 S=136.013187 <phi2>=0.134629 accept=0.753
+sample 4 S=137.211590 <phi2>=0.131219 accept=0.708
+sample 5 S=117.439509 <phi2>=0.123118 accept=0.708
+sample 6 S=128.919485 <phi2>=0.129521 accept=0.712
+sample 7 S=105.595940 <phi2>=0.105902 accept=0.724
+sample 8 S=122.179846 <phi2>=0.130009 accept=0.658
+sample 9 S=120.736057 <phi2>=0.128642 accept=0.691
+sample 10 S=107.185908 <phi2>=0.104972 accept=0.667
+sample 11 S=129.909416 <phi2>=0.121338 accept=0.733
+sample 12 S=136.957420 <phi2>=0.121733 accept=0.695
+sample 13 S=134.750623 <phi2>=0.118071 accept=0.716
+sample 14 S=106.019931 <phi2>=0.096752 accept=0.675
+sample 15 S=122.482182 <phi2>=0.109125 accept=0.691
+sample 16 S=114.640234 <phi2>=0.102902 accept=0.749
+sample 17 S=155.326331 <phi2>=0.131889 accept=0.700
+sample 18 S=111.453873 <phi2>=0.093262 accept=0.700
+sample 19 S=112.064542 <phi2>=0.092217 accept=0.712
+sample 20 S=117.141612 <phi2>=0.099410 accept=0.712
+sample 21 S=134.483705 <phi2>=0.114078 accept=0.720
+sample 22 S=118.680159 <phi2>=0.099546 accept=0.671
+sample 23 S=122.503635 <phi2>=0.099246 accept=0.675
+sample 24 S=117.319373 <phi2>=0.096924 accept=0.700
+sample 25 S=113.051809 <phi2>=0.093412 accept=0.700
+sample 26 S=124.419845 <phi2>=0.102380 accept=0.650
+sample 27 S=123.315306 <phi2>=0.100583 accept=0.683
+sample 28 S=125.389276 <phi2>=0.104199 accept=0.704
+sample 29 S=118.153139 <phi2>=0.099175 accept=0.704
+sample 30 S=107.073275 <phi2>=0.088820 accept=0.770
+sample 31 S=117.518440 <phi2>=0.097829 accept=0.695
+sample 32 S=123.503725 <phi2>=0.104062 accept=0.724
+sample 33 S=117.653097 <phi2>=0.105472 accept=0.679
+sample 34 S=96.244043 <phi2>=0.082326 accept=0.712
+sample 35 S=103.379259 <phi2>=0.086552 accept=0.700
+sample 36 S=105.607656 <phi2>=0.086619 accept=0.728
+sample 37 S=116.407732 <phi2>=0.095982 accept=0.712
+sample 38 S=113.442361 <phi2>=0.094512 accept=0.667
+sample 39 S=119.209742 <phi2>=0.100452 accept=0.712
+sample 40 S=137.119076 <phi2>=0.114320 accept=0.679
+sample 41 S=108.725723 <phi2>=0.090663 accept=0.733
+sample 42 S=121.184224 <phi2>=0.103390 accept=0.683
+sample 43 S=122.773866 <phi2>=0.100641 accept=0.695
+sample 44 S=113.099253 <phi2>=0.093597 accept=0.708
+sample 45 S=117.908899 <phi2>=0.096195 accept=0.650
+sample 46 S=121.742836 <phi2>=0.104387 accept=0.704
+sample 47 S=114.111857 <phi2>=0.098117 accept=0.695
+sample 48 S=124.425007 <phi2>=0.113070 accept=0.728
+sample 49 S=130.457555 <phi2>=0.126700 accept=0.728
+sample 50 S=139.729300 <phi2>=0.143546 accept=0.683
+sample 51 S=126.352955 <phi2>=0.134095 accept=0.708
+sample 52 S=132.533734 <phi2>=0.142662 accept=0.720
+sample 53 S=109.870470 <phi2>=0.115855 accept=0.720
+sample 54 S=133.149022 <phi2>=0.131437 accept=0.700
+sample 55 S=121.151015 <phi2>=0.115714 accept=0.761
+sample 56 S=109.609494 <phi2>=0.100628 accept=0.720
+sample 57 S=113.512753 <phi2>=0.128484 accept=0.716
+sample 58 S=108.110925 <phi2>=0.125510 accept=0.667
+sample 59 S=117.178844 <phi2>=0.134494 accept=0.716
+sample 60 S=139.805885 <phi2>=0.147335 accept=0.687
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 0.5,
+  "lambda": 0.1,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.11008091767130516,
+  "mean_phi4": 0.03657152351869296,
+  "mean_magnetization": -0.00295279390693317,
+  "binder_cumulant": 0.23303176807063408,
+  "mean_acceptance": 0.7039780521262001,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_0.5_lambda_0.5
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.691
+burn-in 20/100 acceptance=0.737
+burn-in 30/100 acceptance=0.687
+burn-in 40/100 acceptance=0.654
+burn-in 50/100 acceptance=0.679
+burn-in 60/100 acceptance=0.638
+burn-in 70/100 acceptance=0.679
+burn-in 80/100 acceptance=0.708
+burn-in 90/100 acceptance=0.683
+burn-in 100/100 acceptance=0.687
+sample 1 S=127.709497 <phi2>=0.129496 accept=0.667
+sample 2 S=114.964884 <phi2>=0.119283 accept=0.695
+sample 3 S=126.836572 <phi2>=0.120111 accept=0.716
+sample 4 S=136.434268 <phi2>=0.126281 accept=0.724
+sample 5 S=118.063220 <phi2>=0.109534 accept=0.708
+sample 6 S=129.964235 <phi2>=0.121335 accept=0.745
+sample 7 S=129.654149 <phi2>=0.130161 accept=0.728
+sample 8 S=116.840716 <phi2>=0.114613 accept=0.638
+sample 9 S=110.404252 <phi2>=0.101506 accept=0.642
+sample 10 S=138.392955 <phi2>=0.120028 accept=0.626
+sample 11 S=128.444090 <phi2>=0.108110 accept=0.737
+sample 12 S=110.254619 <phi2>=0.091699 accept=0.638
+sample 13 S=122.001029 <phi2>=0.103275 accept=0.691
+sample 14 S=96.770810 <phi2>=0.079252 accept=0.720
+sample 15 S=91.446844 <phi2>=0.079627 accept=0.741
+sample 16 S=111.583855 <phi2>=0.096244 accept=0.687
+sample 17 S=119.635345 <phi2>=0.100666 accept=0.675
+sample 18 S=107.083047 <phi2>=0.088194 accept=0.687
+sample 19 S=116.371150 <phi2>=0.095744 accept=0.741
+sample 20 S=131.274134 <phi2>=0.107979 accept=0.708
+sample 21 S=107.447627 <phi2>=0.090031 accept=0.700
+sample 22 S=118.046226 <phi2>=0.100427 accept=0.675
+sample 23 S=130.304492 <phi2>=0.109127 accept=0.642
+sample 24 S=125.746304 <phi2>=0.110108 accept=0.691
+sample 25 S=100.793165 <phi2>=0.087711 accept=0.728
+sample 26 S=118.039407 <phi2>=0.099570 accept=0.700
+sample 27 S=143.483542 <phi2>=0.129461 accept=0.683
+sample 28 S=129.395818 <phi2>=0.127321 accept=0.728
+sample 29 S=125.665306 <phi2>=0.122228 accept=0.704
+sample 30 S=115.353497 <phi2>=0.107167 accept=0.691
+sample 31 S=125.945152 <phi2>=0.106357 accept=0.695
+sample 32 S=103.501277 <phi2>=0.087636 accept=0.695
+sample 33 S=109.311400 <phi2>=0.092297 accept=0.667
+sample 34 S=133.477799 <phi2>=0.122668 accept=0.683
+sample 35 S=133.600441 <phi2>=0.124470 accept=0.704
+sample 36 S=109.432518 <phi2>=0.097439 accept=0.617
+sample 37 S=125.775426 <phi2>=0.116232 accept=0.716
+sample 38 S=116.043437 <phi2>=0.110512 accept=0.691
+sample 39 S=141.229408 <phi2>=0.128446 accept=0.708
+sample 40 S=131.233346 <phi2>=0.117183 accept=0.704
+sample 41 S=112.464190 <phi2>=0.098530 accept=0.716
+sample 42 S=125.176651 <phi2>=0.111041 accept=0.658
+sample 43 S=111.143876 <phi2>=0.094681 accept=0.683
+sample 44 S=110.112317 <phi2>=0.095790 accept=0.700
+sample 45 S=112.102590 <phi2>=0.099280 accept=0.691
+sample 46 S=128.150482 <phi2>=0.122984 accept=0.687
+sample 47 S=145.902684 <phi2>=0.133794 accept=0.691
+sample 48 S=119.334798 <phi2>=0.109648 accept=0.691
+sample 49 S=124.510604 <phi2>=0.112224 accept=0.733
+sample 50 S=122.254963 <phi2>=0.109269 accept=0.695
+sample 51 S=110.737245 <phi2>=0.099130 accept=0.695
+sample 52 S=139.276376 <phi2>=0.123696 accept=0.700
+sample 53 S=120.291395 <phi2>=0.104359 accept=0.733
+sample 54 S=127.130316 <phi2>=0.118103 accept=0.687
+sample 55 S=118.056584 <phi2>=0.116217 accept=0.683
+sample 56 S=142.304114 <phi2>=0.133922 accept=0.708
+sample 57 S=138.539086 <phi2>=0.133091 accept=0.724
+sample 58 S=133.557514 <phi2>=0.123750 accept=0.654
+sample 59 S=117.873790 <phi2>=0.119910 accept=0.695
+sample 60 S=127.176914 <phi2>=0.120907 accept=0.720
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 0.5,
+  "lambda": 0.5,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.11016426960362091,
+  "mean_phi4": 0.03679201401655194,
+  "mean_magnetization": -0.036784329922877716,
+  "binder_cumulant": 0.5022261406335113,
+  "mean_acceptance": 0.694718792866941,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_0.5_lambda_1.0
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.691
+burn-in 20/100 acceptance=0.737
+burn-in 30/100 acceptance=0.695
+burn-in 40/100 acceptance=0.675
+burn-in 50/100 acceptance=0.683
+burn-in 60/100 acceptance=0.687
+burn-in 70/100 acceptance=0.712
+burn-in 80/100 acceptance=0.741
+burn-in 90/100 acceptance=0.724
+burn-in 100/100 acceptance=0.671
+sample 1 S=118.385824 <phi2>=0.097757 accept=0.675
+sample 2 S=121.391375 <phi2>=0.103176 accept=0.753
+sample 3 S=114.843234 <phi2>=0.094207 accept=0.712
+sample 4 S=132.394412 <phi2>=0.108519 accept=0.704
+sample 5 S=119.435331 <phi2>=0.098873 accept=0.642
+sample 6 S=116.886713 <phi2>=0.098101 accept=0.704
+sample 7 S=123.180965 <phi2>=0.102831 accept=0.749
+sample 8 S=100.438631 <phi2>=0.082611 accept=0.642
+sample 9 S=109.024756 <phi2>=0.088770 accept=0.716
+sample 10 S=132.902014 <phi2>=0.110532 accept=0.728
+sample 11 S=126.666533 <phi2>=0.105102 accept=0.720
+sample 12 S=143.443155 <phi2>=0.118786 accept=0.695
+sample 13 S=110.165863 <phi2>=0.091824 accept=0.687
+sample 14 S=125.395278 <phi2>=0.105003 accept=0.675
+sample 15 S=92.664510 <phi2>=0.075356 accept=0.687
+sample 16 S=126.242330 <phi2>=0.104316 accept=0.671
+sample 17 S=101.309027 <phi2>=0.085881 accept=0.712
+sample 18 S=118.855388 <phi2>=0.110015 accept=0.683
+sample 19 S=125.544459 <phi2>=0.109708 accept=0.675
+sample 20 S=143.360816 <phi2>=0.120985 accept=0.733
+sample 21 S=108.375096 <phi2>=0.094152 accept=0.700
+sample 22 S=121.387719 <phi2>=0.111319 accept=0.695
+sample 23 S=106.558575 <phi2>=0.098327 accept=0.679
+sample 24 S=127.359493 <phi2>=0.114037 accept=0.679
+sample 25 S=111.350791 <phi2>=0.104749 accept=0.683
+sample 26 S=134.752421 <phi2>=0.116858 accept=0.667
+sample 27 S=130.950297 <phi2>=0.123905 accept=0.741
+sample 28 S=129.932965 <phi2>=0.123209 accept=0.642
+sample 29 S=136.015321 <phi2>=0.127588 accept=0.724
+sample 30 S=121.667341 <phi2>=0.108890 accept=0.728
+sample 31 S=129.713640 <phi2>=0.108896 accept=0.728
+sample 32 S=108.056120 <phi2>=0.089953 accept=0.745
+sample 33 S=102.310362 <phi2>=0.086207 accept=0.663
+sample 34 S=129.452701 <phi2>=0.115762 accept=0.695
+sample 35 S=128.978302 <phi2>=0.120092 accept=0.720
+sample 36 S=125.081864 <phi2>=0.104455 accept=0.683
+sample 37 S=110.830704 <phi2>=0.094119 accept=0.695
+sample 38 S=118.527539 <phi2>=0.099200 accept=0.704
+sample 39 S=137.561330 <phi2>=0.111649 accept=0.679
+sample 40 S=124.161669 <phi2>=0.101105 accept=0.638
+sample 41 S=133.027011 <phi2>=0.113475 accept=0.712
+sample 42 S=144.101417 <phi2>=0.123010 accept=0.658
+sample 43 S=113.697414 <phi2>=0.093560 accept=0.712
+sample 44 S=131.537763 <phi2>=0.115026 accept=0.704
+sample 45 S=100.396980 <phi2>=0.082251 accept=0.712
+sample 46 S=118.936847 <phi2>=0.099191 accept=0.704
+sample 47 S=120.452762 <phi2>=0.103638 accept=0.712
+sample 48 S=116.531071 <phi2>=0.098392 accept=0.741
+sample 49 S=124.686887 <phi2>=0.104594 accept=0.700
+sample 50 S=115.191374 <phi2>=0.104595 accept=0.716
+sample 51 S=114.498512 <phi2>=0.097672 accept=0.671
+sample 52 S=118.797483 <phi2>=0.102111 accept=0.695
+sample 53 S=114.158460 <phi2>=0.093596 accept=0.712
+sample 54 S=131.859645 <phi2>=0.106322 accept=0.708
+sample 55 S=126.310370 <phi2>=0.102831 accept=0.708
+sample 56 S=142.515803 <phi2>=0.117196 accept=0.733
+sample 57 S=108.167667 <phi2>=0.094057 accept=0.716
+sample 58 S=133.231003 <phi2>=0.121248 accept=0.638
+sample 59 S=119.666260 <phi2>=0.102607 accept=0.712
+sample 60 S=111.788168 <phi2>=0.094787 accept=0.679
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 0.5,
+  "lambda": 1.0,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.10394970825763959,
+  "mean_phi4": 0.032525052372641736,
+  "mean_magnetization": -0.02631151315136546,
+  "binder_cumulant": 0.20763734783876908,
+  "mean_acceptance": 0.6982167352537724,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_1.0_lambda_0.0
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.671
+burn-in 20/100 acceptance=0.741
+burn-in 30/100 acceptance=0.683
+burn-in 40/100 acceptance=0.663
+burn-in 50/100 acceptance=0.733
+burn-in 60/100 acceptance=0.675
+burn-in 70/100 acceptance=0.695
+burn-in 80/100 acceptance=0.737
+burn-in 90/100 acceptance=0.724
+burn-in 100/100 acceptance=0.675
+sample 1 S=105.391492 <phi2>=0.086743 accept=0.712
+sample 2 S=105.305973 <phi2>=0.087223 accept=0.667
+sample 3 S=108.844231 <phi2>=0.092481 accept=0.757
+sample 4 S=129.782653 <phi2>=0.110485 accept=0.663
+sample 5 S=112.929882 <phi2>=0.095026 accept=0.704
+sample 6 S=114.428275 <phi2>=0.095662 accept=0.704
+sample 7 S=102.188462 <phi2>=0.083668 accept=0.728
+sample 8 S=118.756296 <phi2>=0.094410 accept=0.675
+sample 9 S=121.758323 <phi2>=0.101372 accept=0.658
+sample 10 S=133.904404 <phi2>=0.109180 accept=0.691
+sample 11 S=127.318547 <phi2>=0.105020 accept=0.675
+sample 12 S=125.401849 <phi2>=0.101471 accept=0.646
+sample 13 S=127.876342 <phi2>=0.110192 accept=0.675
+sample 14 S=107.245053 <phi2>=0.089255 accept=0.695
+sample 15 S=111.755720 <phi2>=0.090381 accept=0.671
+sample 16 S=116.252024 <phi2>=0.093137 accept=0.741
+sample 17 S=109.505058 <phi2>=0.091150 accept=0.741
+sample 18 S=122.936830 <phi2>=0.103731 accept=0.671
+sample 19 S=123.590942 <phi2>=0.106988 accept=0.712
+sample 20 S=125.092243 <phi2>=0.116662 accept=0.724
+sample 21 S=155.223035 <phi2>=0.145173 accept=0.700
+sample 22 S=134.440212 <phi2>=0.124284 accept=0.675
+sample 23 S=103.646464 <phi2>=0.101155 accept=0.724
+sample 24 S=121.698401 <phi2>=0.114630 accept=0.695
+sample 25 S=150.263686 <phi2>=0.131266 accept=0.691
+sample 26 S=158.320524 <phi2>=0.140056 accept=0.663
+sample 27 S=141.891296 <phi2>=0.134769 accept=0.700
+sample 28 S=109.330358 <phi2>=0.112239 accept=0.679
+sample 29 S=128.637008 <phi2>=0.120684 accept=0.700
+sample 30 S=109.405402 <phi2>=0.092345 accept=0.691
+sample 31 S=121.954314 <phi2>=0.098169 accept=0.654
+sample 32 S=130.804299 <phi2>=0.105468 accept=0.675
+sample 33 S=126.833957 <phi2>=0.103810 accept=0.724
+sample 34 S=117.172291 <phi2>=0.093975 accept=0.679
+sample 35 S=127.782035 <phi2>=0.104440 accept=0.720
+sample 36 S=104.122507 <phi2>=0.084709 accept=0.691
+sample 37 S=131.091609 <phi2>=0.106349 accept=0.679
+sample 38 S=118.327145 <phi2>=0.097982 accept=0.695
+sample 39 S=106.905556 <phi2>=0.090669 accept=0.687
+sample 40 S=121.486797 <phi2>=0.098382 accept=0.728
+sample 41 S=122.425176 <phi2>=0.102692 accept=0.720
+sample 42 S=120.262095 <phi2>=0.103371 accept=0.708
+sample 43 S=124.713727 <phi2>=0.106375 accept=0.654
+sample 44 S=137.478716 <phi2>=0.117922 accept=0.687
+sample 45 S=118.670627 <phi2>=0.095413 accept=0.691
+sample 46 S=94.709192 <phi2>=0.078839 accept=0.720
+sample 47 S=106.524555 <phi2>=0.086873 accept=0.700
+sample 48 S=131.384948 <phi2>=0.110139 accept=0.630
+sample 49 S=125.295660 <phi2>=0.102106 accept=0.700
+sample 50 S=133.136477 <phi2>=0.109667 accept=0.691
+sample 51 S=125.590703 <phi2>=0.100139 accept=0.683
+sample 52 S=140.810236 <phi2>=0.114651 accept=0.667
+sample 53 S=112.757917 <phi2>=0.092286 accept=0.720
+sample 54 S=110.670087 <phi2>=0.090162 accept=0.733
+sample 55 S=130.970407 <phi2>=0.107195 accept=0.687
+sample 56 S=107.673228 <phi2>=0.089935 accept=0.716
+sample 57 S=121.338176 <phi2>=0.109350 accept=0.737
+sample 58 S=113.440378 <phi2>=0.094174 accept=0.658
+sample 59 S=127.158275 <phi2>=0.109888 accept=0.716
+sample 60 S=116.499641 <phi2>=0.098302 accept=0.728
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 1.0,
+  "lambda": 0.0,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.10307114621546991,
+  "mean_phi4": 0.03259799326133566,
+  "mean_magnetization": -0.019327125970632186,
+  "binder_cumulant": 0.11884369588273935,
+  "mean_acceptance": 0.6951303155006859,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_1.0_lambda_0.1
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.671
+burn-in 20/100 acceptance=0.741
+burn-in 30/100 acceptance=0.683
+burn-in 40/100 acceptance=0.663
+burn-in 50/100 acceptance=0.733
+burn-in 60/100 acceptance=0.691
+burn-in 70/100 acceptance=0.700
+burn-in 80/100 acceptance=0.683
+burn-in 90/100 acceptance=0.712
+burn-in 100/100 acceptance=0.704
+sample 1 S=124.277064 <phi2>=0.107269 accept=0.667
+sample 2 S=113.194354 <phi2>=0.095615 accept=0.650
+sample 3 S=116.598056 <phi2>=0.095906 accept=0.737
+sample 4 S=118.577973 <phi2>=0.096076 accept=0.679
+sample 5 S=130.087453 <phi2>=0.106422 accept=0.663
+sample 6 S=133.754552 <phi2>=0.111480 accept=0.704
+sample 7 S=125.335593 <phi2>=0.101900 accept=0.712
+sample 8 S=112.335766 <phi2>=0.090687 accept=0.671
+sample 9 S=110.260356 <phi2>=0.092949 accept=0.745
+sample 10 S=116.180130 <phi2>=0.096515 accept=0.658
+sample 11 S=99.688958 <phi2>=0.083352 accept=0.675
+sample 12 S=118.046270 <phi2>=0.096990 accept=0.716
+sample 13 S=125.064819 <phi2>=0.105759 accept=0.679
+sample 14 S=116.067721 <phi2>=0.099516 accept=0.704
+sample 15 S=112.344647 <phi2>=0.090582 accept=0.728
+sample 16 S=122.746713 <phi2>=0.102383 accept=0.737
+sample 17 S=106.223799 <phi2>=0.090272 accept=0.683
+sample 18 S=120.582353 <phi2>=0.099166 accept=0.679
+sample 19 S=141.393656 <phi2>=0.119141 accept=0.733
+sample 20 S=121.549295 <phi2>=0.103799 accept=0.712
+sample 21 S=115.513984 <phi2>=0.105101 accept=0.687
+sample 22 S=136.783970 <phi2>=0.121341 accept=0.716
+sample 23 S=117.541982 <phi2>=0.105730 accept=0.683
+sample 24 S=111.309048 <phi2>=0.098442 accept=0.708
+sample 25 S=125.257754 <phi2>=0.110098 accept=0.650
+sample 26 S=118.823368 <phi2>=0.097892 accept=0.675
+sample 27 S=130.876162 <phi2>=0.112841 accept=0.626
+sample 28 S=110.316973 <phi2>=0.092388 accept=0.704
+sample 29 S=135.799140 <phi2>=0.114443 accept=0.741
+sample 30 S=126.443795 <phi2>=0.105876 accept=0.712
+sample 31 S=116.018907 <phi2>=0.094173 accept=0.745
+sample 32 S=113.179675 <phi2>=0.091504 accept=0.691
+sample 33 S=119.484983 <phi2>=0.096021 accept=0.733
+sample 34 S=131.304475 <phi2>=0.108463 accept=0.741
+sample 35 S=137.537151 <phi2>=0.111936 accept=0.691
+sample 36 S=119.878227 <phi2>=0.096887 accept=0.621
+sample 37 S=135.173215 <phi2>=0.110692 accept=0.691
+sample 38 S=132.129249 <phi2>=0.106210 accept=0.733
+sample 39 S=138.773609 <phi2>=0.113609 accept=0.675
+sample 40 S=113.527335 <phi2>=0.093598 accept=0.720
+sample 41 S=105.352684 <phi2>=0.086523 accept=0.695
+sample 42 S=136.686353 <phi2>=0.119896 accept=0.634
+sample 43 S=127.257491 <phi2>=0.113139 accept=0.667
+sample 44 S=125.634337 <phi2>=0.116627 accept=0.695
+sample 45 S=124.361839 <phi2>=0.120918 accept=0.720
+sample 46 S=114.479612 <phi2>=0.114590 accept=0.708
+sample 47 S=113.539800 <phi2>=0.102163 accept=0.700
+sample 48 S=118.419871 <phi2>=0.106797 accept=0.712
+sample 49 S=122.983907 <phi2>=0.104133 accept=0.700
+sample 50 S=138.071000 <phi2>=0.118601 accept=0.634
+sample 51 S=133.260998 <phi2>=0.109271 accept=0.700
+sample 52 S=115.034103 <phi2>=0.098703 accept=0.749
+sample 53 S=112.316957 <phi2>=0.093057 accept=0.654
+sample 54 S=112.289732 <phi2>=0.093269 accept=0.691
+sample 55 S=130.679470 <phi2>=0.114691 accept=0.691
+sample 56 S=125.690603 <phi2>=0.101793 accept=0.749
+sample 57 S=130.748926 <phi2>=0.106227 accept=0.638
+sample 58 S=127.604227 <phi2>=0.109262 accept=0.675
+sample 59 S=143.875042 <phi2>=0.121413 accept=0.679
+sample 60 S=115.875533 <phi2>=0.100336 accept=0.724
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 1.0,
+  "lambda": 0.1,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.1037405340676884,
+  "mean_phi4": 0.033031489466235645,
+  "mean_magnetization": -0.04939127766893543,
+  "binder_cumulant": 0.2993973773065496,
+  "mean_acceptance": 0.6947873799725651,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_1.0_lambda_0.5
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.679
+burn-in 20/100 acceptance=0.733
+burn-in 30/100 acceptance=0.745
+burn-in 40/100 acceptance=0.658
+burn-in 50/100 acceptance=0.749
+burn-in 60/100 acceptance=0.683
+burn-in 70/100 acceptance=0.700
+burn-in 80/100 acceptance=0.704
+burn-in 90/100 acceptance=0.691
+burn-in 100/100 acceptance=0.753
+sample 1 S=129.293651 <phi2>=0.106392 accept=0.700
+sample 2 S=120.382809 <phi2>=0.100801 accept=0.675
+sample 3 S=131.890714 <phi2>=0.109000 accept=0.691
+sample 4 S=135.843932 <phi2>=0.112660 accept=0.733
+sample 5 S=119.823728 <phi2>=0.098679 accept=0.720
+sample 6 S=112.851581 <phi2>=0.093291 accept=0.671
+sample 7 S=125.247948 <phi2>=0.102550 accept=0.720
+sample 8 S=117.289644 <phi2>=0.100710 accept=0.712
+sample 9 S=129.340366 <phi2>=0.109707 accept=0.716
+sample 10 S=138.011756 <phi2>=0.118104 accept=0.695
+sample 11 S=111.975721 <phi2>=0.091850 accept=0.749
+sample 12 S=128.610244 <phi2>=0.104225 accept=0.621
+sample 13 S=118.125574 <phi2>=0.096258 accept=0.704
+sample 14 S=118.127791 <phi2>=0.097988 accept=0.683
+sample 15 S=127.185173 <phi2>=0.108304 accept=0.700
+sample 16 S=132.433593 <phi2>=0.108842 accept=0.720
+sample 17 S=124.502207 <phi2>=0.112166 accept=0.667
+sample 18 S=127.683915 <phi2>=0.106619 accept=0.654
+sample 19 S=120.240897 <phi2>=0.096482 accept=0.728
+sample 20 S=128.219927 <phi2>=0.103513 accept=0.675
+sample 21 S=110.380815 <phi2>=0.090646 accept=0.741
+sample 22 S=112.270344 <phi2>=0.090347 accept=0.695
+sample 23 S=111.310842 <phi2>=0.092466 accept=0.687
+sample 24 S=108.663807 <phi2>=0.096034 accept=0.695
+sample 25 S=118.989368 <phi2>=0.100110 accept=0.695
+sample 26 S=122.684106 <phi2>=0.102520 accept=0.638
+sample 27 S=129.738865 <phi2>=0.107114 accept=0.720
+sample 28 S=115.366447 <phi2>=0.097011 accept=0.658
+sample 29 S=114.074228 <phi2>=0.103365 accept=0.741
+sample 30 S=122.155700 <phi2>=0.114900 accept=0.716
+sample 31 S=128.103275 <phi2>=0.120094 accept=0.695
+sample 32 S=129.615023 <phi2>=0.126542 accept=0.728
+sample 33 S=134.815776 <phi2>=0.122904 accept=0.708
+sample 34 S=146.864904 <phi2>=0.124980 accept=0.679
+sample 35 S=120.279986 <phi2>=0.116984 accept=0.695
+sample 36 S=119.753953 <phi2>=0.100233 accept=0.667
+sample 37 S=122.014420 <phi2>=0.099377 accept=0.658
+sample 38 S=105.401295 <phi2>=0.085223 accept=0.675
+sample 39 S=133.614878 <phi2>=0.105618 accept=0.663
+sample 40 S=118.077913 <phi2>=0.095898 accept=0.704
+sample 41 S=119.233732 <phi2>=0.095768 accept=0.667
+sample 42 S=120.381914 <phi2>=0.099199 accept=0.695
+sample 43 S=118.100980 <phi2>=0.096461 accept=0.687
+sample 44 S=111.173875 <phi2>=0.092810 accept=0.704
+sample 45 S=119.809737 <phi2>=0.101646 accept=0.683
+sample 46 S=146.092568 <phi2>=0.119865 accept=0.704
+sample 47 S=111.647066 <phi2>=0.093715 accept=0.679
+sample 48 S=127.868511 <phi2>=0.107476 accept=0.679
+sample 49 S=135.250500 <phi2>=0.115116 accept=0.716
+sample 50 S=112.304107 <phi2>=0.093358 accept=0.737
+sample 51 S=99.620921 <phi2>=0.081193 accept=0.691
+sample 52 S=120.305651 <phi2>=0.098615 accept=0.683
+sample 53 S=98.204874 <phi2>=0.080241 accept=0.667
+sample 54 S=119.686367 <phi2>=0.098106 accept=0.728
+sample 55 S=127.864438 <phi2>=0.105928 accept=0.667
+sample 56 S=131.827083 <phi2>=0.108076 accept=0.728
+sample 57 S=127.452615 <phi2>=0.103021 accept=0.687
+sample 58 S=115.346577 <phi2>=0.094479 accept=0.700
+sample 59 S=127.149839 <phi2>=0.104222 accept=0.720
+sample 60 S=114.442544 <phi2>=0.095445 accept=0.724
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 1.0,
+  "lambda": 0.5,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.10258740710282538,
+  "mean_phi4": 0.03084322758113057,
+  "mean_magnetization": -4.455050297645265e-05,
+  "binder_cumulant": 0.016904948644141493,
+  "mean_acceptance": 0.695679012345679,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+==================================
+5D EXPERIMENT: m2_1.0_lambda_1.0
+==================================
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+Spectrum skipped: matrix too large or --skip-spectrum used.
+[4/5] Running scalar-field Monte Carlo...
+burn-in 10/100 acceptance=0.679
+burn-in 20/100 acceptance=0.700
+burn-in 30/100 acceptance=0.687
+burn-in 40/100 acceptance=0.700
+burn-in 50/100 acceptance=0.679
+burn-in 60/100 acceptance=0.675
+burn-in 70/100 acceptance=0.712
+burn-in 80/100 acceptance=0.712
+burn-in 90/100 acceptance=0.695
+burn-in 100/100 acceptance=0.691
+sample 1 S=122.986233 <phi2>=0.099454 accept=0.658
+sample 2 S=124.473713 <phi2>=0.102072 accept=0.679
+sample 3 S=127.571709 <phi2>=0.104428 accept=0.720
+sample 4 S=128.784128 <phi2>=0.104301 accept=0.728
+sample 5 S=118.662153 <phi2>=0.096637 accept=0.683
+sample 6 S=119.558580 <phi2>=0.095415 accept=0.728
+sample 7 S=126.723003 <phi2>=0.101427 accept=0.737
+sample 8 S=116.974429 <phi2>=0.097365 accept=0.675
+sample 9 S=130.028369 <phi2>=0.109530 accept=0.741
+sample 10 S=120.587403 <phi2>=0.095151 accept=0.695
+sample 11 S=119.460580 <phi2>=0.097921 accept=0.708
+sample 12 S=115.367267 <phi2>=0.103029 accept=0.675
+sample 13 S=106.932740 <phi2>=0.104900 accept=0.704
+sample 14 S=100.959117 <phi2>=0.086572 accept=0.638
+sample 15 S=131.136370 <phi2>=0.108534 accept=0.700
+sample 16 S=148.019322 <phi2>=0.119908 accept=0.695
+sample 17 S=118.736980 <phi2>=0.098439 accept=0.683
+sample 18 S=135.864778 <phi2>=0.113977 accept=0.741
+sample 19 S=116.457602 <phi2>=0.099543 accept=0.741
+sample 20 S=102.457282 <phi2>=0.096273 accept=0.716
+sample 21 S=110.992271 <phi2>=0.103011 accept=0.728
+sample 22 S=92.983779 <phi2>=0.090810 accept=0.716
+sample 23 S=119.070556 <phi2>=0.114905 accept=0.733
+sample 24 S=124.189453 <phi2>=0.116525 accept=0.667
+sample 25 S=130.069646 <phi2>=0.128333 accept=0.687
+sample 26 S=119.299219 <phi2>=0.127937 accept=0.687
+sample 27 S=136.976028 <phi2>=0.127538 accept=0.712
+sample 28 S=140.038370 <phi2>=0.140222 accept=0.708
+sample 29 S=122.136581 <phi2>=0.136504 accept=0.757
+sample 30 S=116.318519 <phi2>=0.124801 accept=0.708
+sample 31 S=140.691402 <phi2>=0.145708 accept=0.691
+sample 32 S=121.009377 <phi2>=0.126060 accept=0.737
+sample 33 S=121.524580 <phi2>=0.112184 accept=0.700
+sample 34 S=112.222737 <phi2>=0.099535 accept=0.708
+sample 35 S=133.977435 <phi2>=0.121241 accept=0.630
+sample 36 S=115.414847 <phi2>=0.105635 accept=0.728
+sample 37 S=114.855761 <phi2>=0.101744 accept=0.695
+sample 38 S=119.493746 <phi2>=0.108107 accept=0.683
+sample 39 S=114.292616 <phi2>=0.098515 accept=0.691
+sample 40 S=123.107982 <phi2>=0.101213 accept=0.650
+sample 41 S=116.847330 <phi2>=0.097685 accept=0.741
+sample 42 S=121.451007 <phi2>=0.097803 accept=0.642
+sample 43 S=117.416278 <phi2>=0.097920 accept=0.683
+sample 44 S=113.435100 <phi2>=0.094789 accept=0.675
+sample 45 S=119.844923 <phi2>=0.099399 accept=0.658
+sample 46 S=118.890970 <phi2>=0.102899 accept=0.675
+sample 47 S=130.938171 <phi2>=0.108572 accept=0.658
+sample 48 S=134.442921 <phi2>=0.113766 accept=0.658
+sample 49 S=120.945715 <phi2>=0.099216 accept=0.704
+sample 50 S=116.919534 <phi2>=0.098453 accept=0.737
+sample 51 S=126.124585 <phi2>=0.107646 accept=0.663
+sample 52 S=135.993948 <phi2>=0.111701 accept=0.712
+sample 53 S=135.634349 <phi2>=0.110655 accept=0.704
+sample 54 S=123.225490 <phi2>=0.099762 accept=0.724
+sample 55 S=117.749821 <phi2>=0.098241 accept=0.708
+sample 56 S=137.757190 <phi2>=0.110397 accept=0.733
+sample 57 S=106.288454 <phi2>=0.087562 accept=0.667
+sample 58 S=123.839897 <phi2>=0.101308 accept=0.667
+sample 59 S=119.146290 <phi2>=0.097551 accept=0.708
+sample 60 S=140.766118 <phi2>=0.113955 accept=0.761
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 3,
+  "vertices": 243,
+  "simplices": 29160,
+  "m2": 1.0,
+  "lambda": 1.0,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 0.10691145085925914,
+  "mean_phi4": 0.03454400426846863,
+  "mean_magnetization": -0.06506853738722002,
+  "binder_cumulant": 0.16098874718736167,
+  "mean_acceptance": 0.6989711934156376,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.3944401189291966e-13,
+    "minimum_mass_eigenvalue": 0.1428571428571421,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+5D parameter scan finished.

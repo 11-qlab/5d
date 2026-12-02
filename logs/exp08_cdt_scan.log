@@ -1,0 +1,720 @@
+== exp08 k0_0.5_k5_0.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=43618.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=43618.500 <phi2>=0.91364 N5=29160
+       sample 20 S=43618.500 <phi2>=0.95955 N5=29160
+       sample 30 S=43618.500 <phi2>=1.15324 N5=29160
+       sample 40 S=43618.500 <phi2>=1.17221 N5=29160
+       sample 50 S=43618.500 <phi2>=1.25531 N5=29160
+       sample 60 S=43618.500 <phi2>=1.18075 N5=29160
+       sample 70 S=43618.500 <phi2>=1.20151 N5=29160
+       sample 80 S=43618.500 <phi2>=1.12813 N5=29160
+       sample 90 S=43618.500 <phi2>=1.24142 N5=29160
+       sample 100 S=43618.500 <phi2>=1.20202 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 0.5,
+  "kappa5": 0.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 43618.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": -0.00805017863754321,
+  "binder_cumulant": 0.3147462957769954,
+  "mean_acceptance": 0.5172951675338396,
+  "seed": 553
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_0.5_k5_0.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=58198.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=58198.500 <phi2>=0.95651 N5=29160
+       sample 20 S=58198.500 <phi2>=1.07607 N5=29160
+       sample 30 S=58198.500 <phi2>=1.10145 N5=29160
+       sample 40 S=58198.500 <phi2>=1.10473 N5=29160
+       sample 50 S=58198.500 <phi2>=1.18055 N5=29160
+       sample 60 S=58198.500 <phi2>=1.15271 N5=29160
+       sample 70 S=58198.500 <phi2>=1.15893 N5=29160
+       sample 80 S=58198.500 <phi2>=1.14004 N5=29160
+       sample 90 S=58198.500 <phi2>=1.17189 N5=29160
+       sample 100 S=58198.500 <phi2>=1.22607 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 0.5,
+  "kappa5": 0.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 58198.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.017262784302081214,
+  "binder_cumulant": 0.3431153237298141,
+  "mean_acceptance": 0.5047992186357798,
+  "seed": 564
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_0.5_k5_1.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=72778.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=72778.500 <phi2>=1.02366 N5=29160
+       sample 20 S=72778.500 <phi2>=1.07209 N5=29160
+       sample 30 S=72778.500 <phi2>=1.25344 N5=29160
+       sample 40 S=72778.500 <phi2>=1.25404 N5=29160
+       sample 50 S=72778.500 <phi2>=1.31061 N5=29160
+       sample 60 S=72778.500 <phi2>=1.32980 N5=29160
+       sample 70 S=72778.500 <phi2>=1.17905 N5=29160
+       sample 80 S=72778.500 <phi2>=1.13739 N5=29160
+       sample 90 S=72778.500 <phi2>=1.26513 N5=29160
+       sample 100 S=72778.500 <phi2>=1.31022 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 0.5,
+  "kappa5": 1.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 72778.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.08102574013660947,
+  "binder_cumulant": 0.47043836707868336,
+  "mean_acceptance": 0.5001308224204677,
+  "seed": 581
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_0.5_k5_1.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=87358.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=87358.500 <phi2>=0.93206 N5=29160
+       sample 20 S=87358.500 <phi2>=1.03143 N5=29160
+       sample 30 S=87358.500 <phi2>=1.05316 N5=29160
+       sample 40 S=87358.500 <phi2>=1.15711 N5=29160
+       sample 50 S=87358.500 <phi2>=1.11908 N5=29160
+       sample 60 S=87358.500 <phi2>=1.03344 N5=29160
+       sample 70 S=87358.500 <phi2>=1.14544 N5=29160
+       sample 80 S=87358.500 <phi2>=1.15081 N5=29160
+       sample 90 S=87358.500 <phi2>=1.09659 N5=29160
+       sample 100 S=87358.500 <phi2>=1.22660 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 0.5,
+  "kappa5": 1.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 87358.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": -0.06438823030755579,
+  "binder_cumulant": 0.4652816117466254,
+  "mean_acceptance": 0.5073851079536879,
+  "seed": 539
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_1.0_k5_0.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=43497.000000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=43497.000 <phi2>=0.95598 N5=29160
+       sample 20 S=43497.000 <phi2>=1.01853 N5=29160
+       sample 30 S=43497.000 <phi2>=1.16859 N5=29160
+       sample 40 S=43497.000 <phi2>=1.23014 N5=29160
+       sample 50 S=43497.000 <phi2>=1.18055 N5=29160
+       sample 60 S=43497.000 <phi2>=1.13593 N5=29160
+       sample 70 S=43497.000 <phi2>=1.24525 N5=29160
+       sample 80 S=43497.000 <phi2>=1.21339 N5=29160
+       sample 90 S=43497.000 <phi2>=1.20945 N5=29160
+       sample 100 S=43497.000 <phi2>=1.14990 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 1.0,
+  "kappa5": 0.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 43497.0,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.0007704606449360066,
+  "binder_cumulant": 0.2037554827986472,
+  "mean_acceptance": 0.4702395820835596,
+  "seed": 536
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_1.0_k5_0.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=58077.000000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=58077.000 <phi2>=0.98807 N5=29160
+       sample 20 S=58077.000 <phi2>=1.08521 N5=29160
+       sample 30 S=58077.000 <phi2>=1.19615 N5=29160
+       sample 40 S=58077.000 <phi2>=1.23501 N5=29160
+       sample 50 S=58077.000 <phi2>=1.26785 N5=29160
+       sample 60 S=58077.000 <phi2>=1.21039 N5=29160
+       sample 70 S=58077.000 <phi2>=1.17402 N5=29160
+       sample 80 S=58077.000 <phi2>=1.27254 N5=29160
+       sample 90 S=58077.000 <phi2>=1.12262 N5=29160
+       sample 100 S=58077.000 <phi2>=1.12358 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 1.0,
+  "kappa5": 0.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 58077.0,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.018740013970721975,
+  "binder_cumulant": 0.2122354228048532,
+  "mean_acceptance": 0.4741210481225879,
+  "seed": 570
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_1.0_k5_1.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=72657.000000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=72657.000 <phi2>=1.02185 N5=29160
+       sample 20 S=72657.000 <phi2>=1.09539 N5=29160
+       sample 30 S=72657.000 <phi2>=1.24210 N5=29160
+       sample 40 S=72657.000 <phi2>=1.28837 N5=29160
+       sample 50 S=72657.000 <phi2>=1.14401 N5=29160
+       sample 60 S=72657.000 <phi2>=1.27479 N5=29160
+       sample 70 S=72657.000 <phi2>=1.15903 N5=29160
+       sample 80 S=72657.000 <phi2>=1.25072 N5=29160
+       sample 90 S=72657.000 <phi2>=1.17296 N5=29160
+       sample 100 S=72657.000 <phi2>=1.03671 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 1.0,
+  "kappa5": 1.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 72657.0,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": -0.07315723376264704,
+  "binder_cumulant": 0.5387977029149107,
+  "mean_acceptance": 0.5415726750023192,
+  "seed": 622
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_1.0_k5_1.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=87237.000000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=87237.000 <phi2>=0.99126 N5=29160
+       sample 20 S=87237.000 <phi2>=1.10243 N5=29160
+       sample 30 S=87237.000 <phi2>=1.21898 N5=29160
+       sample 40 S=87237.000 <phi2>=1.25170 N5=29160
+       sample 50 S=87237.000 <phi2>=1.24803 N5=29160
+       sample 60 S=87237.000 <phi2>=1.28996 N5=29160
+       sample 70 S=87237.000 <phi2>=1.44545 N5=29160
+       sample 80 S=87237.000 <phi2>=1.37112 N5=29160
+       sample 90 S=87237.000 <phi2>=1.36891 N5=29160
+       sample 100 S=87237.000 <phi2>=1.38049 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 1.0,
+  "kappa5": 1.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 87237.0,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.022226892626167633,
+  "binder_cumulant": 0.24240374464435543,
+  "mean_acceptance": 0.5063245252829385,
+  "seed": 571
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_1.5_k5_0.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=43375.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=43375.500 <phi2>=1.00984 N5=29160
+       sample 20 S=43375.500 <phi2>=1.08832 N5=29160
+       sample 30 S=43375.500 <phi2>=1.22948 N5=29160
+       sample 40 S=43375.500 <phi2>=1.24253 N5=29160
+       sample 50 S=43375.500 <phi2>=1.18078 N5=29160
+       sample 60 S=43375.500 <phi2>=1.21350 N5=29160
+       sample 70 S=43375.500 <phi2>=1.23051 N5=29160
+       sample 80 S=43375.500 <phi2>=1.07641 N5=29160
+       sample 90 S=43375.500 <phi2>=1.15461 N5=29160
+       sample 100 S=43375.500 <phi2>=1.35214 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 1.5,
+  "kappa5": 0.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 43375.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": -0.03187276002590418,
+  "binder_cumulant": 0.31819670762758834,
+  "mean_acceptance": 0.4591542515722645,
+  "seed": 558
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_1.5_k5_0.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=57955.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=57955.500 <phi2>=1.04897 N5=29160
+       sample 20 S=57955.500 <phi2>=1.10853 N5=29160
+       sample 30 S=57955.500 <phi2>=1.10303 N5=29160
+       sample 40 S=57955.500 <phi2>=1.04755 N5=29160
+       sample 50 S=57955.500 <phi2>=1.11937 N5=29160
+       sample 60 S=57955.500 <phi2>=1.19129 N5=29160
+       sample 70 S=57955.500 <phi2>=1.13798 N5=29160
+       sample 80 S=57955.500 <phi2>=1.01400 N5=29160
+       sample 90 S=57955.500 <phi2>=1.09813 N5=29160
+       sample 100 S=57955.500 <phi2>=1.14467 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 1.5,
+  "kappa5": 0.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 57955.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": -0.008024404281254657,
+  "binder_cumulant": 0.18531040350261951,
+  "mean_acceptance": 0.4910178136673746,
+  "seed": 577
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_1.5_k5_1.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=72535.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=72535.500 <phi2>=0.83094 N5=29160
+       sample 20 S=72535.500 <phi2>=1.00643 N5=29160
+       sample 30 S=72535.500 <phi2>=1.10641 N5=29160
+       sample 40 S=72535.500 <phi2>=1.07382 N5=29160
+       sample 50 S=72535.500 <phi2>=1.17854 N5=29160
+       sample 60 S=72535.500 <phi2>=1.16677 N5=29160
+       sample 70 S=72535.500 <phi2>=1.26628 N5=29160
+       sample 80 S=72535.500 <phi2>=1.26244 N5=29160
+       sample 90 S=72535.500 <phi2>=1.15733 N5=29160
+       sample 100 S=72535.500 <phi2>=1.16030 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 1.5,
+  "kappa5": 1.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 72535.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": -0.05229853311122314,
+  "binder_cumulant": 0.05658844857379286,
+  "mean_acceptance": 0.4710057951163431,
+  "seed": 549
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_1.5_k5_1.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=87115.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=87115.500 <phi2>=0.95651 N5=29160
+       sample 20 S=87115.500 <phi2>=1.07607 N5=29160
+       sample 30 S=87115.500 <phi2>=1.10145 N5=29160
+       sample 40 S=87115.500 <phi2>=1.10473 N5=29160
+       sample 50 S=87115.500 <phi2>=1.18055 N5=29160
+       sample 60 S=87115.500 <phi2>=1.15271 N5=29160
+       sample 70 S=87115.500 <phi2>=1.15893 N5=29160
+       sample 80 S=87115.500 <phi2>=1.14004 N5=29160
+       sample 90 S=87115.500 <phi2>=1.17189 N5=29160
+       sample 100 S=87115.500 <phi2>=1.22607 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 1.5,
+  "kappa5": 1.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 87115.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.017262784302081214,
+  "binder_cumulant": 0.3431153237298141,
+  "mean_acceptance": 0.5047992186357798,
+  "seed": 564
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_2.0_k5_0.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=43254.000000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=43254.000 <phi2>=0.99619 N5=29160
+       sample 20 S=43254.000 <phi2>=0.99648 N5=29160
+       sample 30 S=43254.000 <phi2>=1.22071 N5=29160
+       sample 40 S=43254.000 <phi2>=1.25667 N5=29160
+       sample 50 S=43254.000 <phi2>=1.28802 N5=29160
+       sample 60 S=43254.000 <phi2>=1.18038 N5=29160
+       sample 70 S=43254.000 <phi2>=1.27500 N5=29160
+       sample 80 S=43254.000 <phi2>=1.27810 N5=29160
+       sample 90 S=43254.000 <phi2>=1.35013 N5=29160
+       sample 100 S=43254.000 <phi2>=1.27239 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 2.0,
+  "kappa5": 0.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 43254.0,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.018001884401619143,
+  "binder_cumulant": 0.1474851468953624,
+  "mean_acceptance": 0.4877718181207984,
+  "seed": 592
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_2.0_k5_0.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=57834.000000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=57834.000 <phi2>=0.93571 N5=29160
+       sample 20 S=57834.000 <phi2>=1.00373 N5=29160
+       sample 30 S=57834.000 <phi2>=1.04420 N5=29160
+       sample 40 S=57834.000 <phi2>=1.11665 N5=29160
+       sample 50 S=57834.000 <phi2>=1.22257 N5=29160
+       sample 60 S=57834.000 <phi2>=1.20300 N5=29160
+       sample 70 S=57834.000 <phi2>=1.16497 N5=29160
+       sample 80 S=57834.000 <phi2>=1.27283 N5=29160
+       sample 90 S=57834.000 <phi2>=1.16402 N5=29160
+       sample 100 S=57834.000 <phi2>=1.17320 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 2.0,
+  "kappa5": 0.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 57834.0,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.029011963128631343,
+  "binder_cumulant": 0.18786880336434275,
+  "mean_acceptance": 0.49579960091372144,
+  "seed": 599
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_2.0_k5_1.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=72414.000000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=72414.000 <phi2>=0.81488 N5=29160
+       sample 20 S=72414.000 <phi2>=0.93839 N5=29160
+       sample 30 S=72414.000 <phi2>=0.94939 N5=29160
+       sample 40 S=72414.000 <phi2>=1.02010 N5=29160
+       sample 50 S=72414.000 <phi2>=1.11592 N5=29160
+       sample 60 S=72414.000 <phi2>=1.24850 N5=29160
+       sample 70 S=72414.000 <phi2>=1.29092 N5=29160
+       sample 80 S=72414.000 <phi2>=1.34516 N5=29160
+       sample 90 S=72414.000 <phi2>=1.38155 N5=29160
+       sample 100 S=72414.000 <phi2>=1.30046 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 2.0,
+  "kappa5": 1.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 72414.0,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.06209322072158595,
+  "binder_cumulant": 0.48649132881367774,
+  "mean_acceptance": 0.5241803497908528,
+  "seed": 526
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_2.0_k5_1.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=86994.000000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=86994.000 <phi2>=0.88067 N5=29160
+       sample 20 S=86994.000 <phi2>=0.92271 N5=29160
+       sample 30 S=86994.000 <phi2>=1.05550 N5=29160
+       sample 40 S=86994.000 <phi2>=1.05831 N5=29160
+       sample 50 S=86994.000 <phi2>=1.16249 N5=29160
+       sample 60 S=86994.000 <phi2>=1.17986 N5=29160
+       sample 70 S=86994.000 <phi2>=1.30709 N5=29160
+       sample 80 S=86994.000 <phi2>=1.17757 N5=29160
+       sample 90 S=86994.000 <phi2>=1.20814 N5=29160
+       sample 100 S=86994.000 <phi2>=1.25623 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 2.0,
+  "kappa5": 1.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 86994.0,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.09037837838336472,
+  "binder_cumulant": 0.4130307794978171,
+  "mean_acceptance": 0.5354865924163722,
+  "seed": 538
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_2.5_k5_0.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=43132.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=43132.500 <phi2>=0.95132 N5=29160
+       sample 20 S=43132.500 <phi2>=1.05268 N5=29160
+       sample 30 S=43132.500 <phi2>=0.99040 N5=29160
+       sample 40 S=43132.500 <phi2>=1.09852 N5=29160
+       sample 50 S=43132.500 <phi2>=1.12231 N5=29160
+       sample 60 S=43132.500 <phi2>=1.27062 N5=29160
+       sample 70 S=43132.500 <phi2>=1.25878 N5=29160
+       sample 80 S=43132.500 <phi2>=1.07453 N5=29160
+       sample 90 S=43132.500 <phi2>=1.18880 N5=29160
+       sample 100 S=43132.500 <phi2>=1.25345 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 2.5,
+  "kappa5": 0.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 43132.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": -0.058077311223581764,
+  "binder_cumulant": 0.40206157795483866,
+  "mean_acceptance": 0.4962484880220945,
+  "seed": 623
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_2.5_k5_0.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=57712.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=57712.500 <phi2>=0.93206 N5=29160
+       sample 20 S=57712.500 <phi2>=1.03143 N5=29160
+       sample 30 S=57712.500 <phi2>=1.05316 N5=29160
+       sample 40 S=57712.500 <phi2>=1.15711 N5=29160
+       sample 50 S=57712.500 <phi2>=1.11908 N5=29160
+       sample 60 S=57712.500 <phi2>=1.03344 N5=29160
+       sample 70 S=57712.500 <phi2>=1.14544 N5=29160
+       sample 80 S=57712.500 <phi2>=1.15081 N5=29160
+       sample 90 S=57712.500 <phi2>=1.09659 N5=29160
+       sample 100 S=57712.500 <phi2>=1.22660 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 2.5,
+  "kappa5": 0.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 57712.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": -0.06438823030755579,
+  "binder_cumulant": 0.4652816117466254,
+  "mean_acceptance": 0.5073851079536879,
+  "seed": 539
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_2.5_k5_1.0 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=72292.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=72292.500 <phi2>=1.07713 N5=29160
+       sample 20 S=72292.500 <phi2>=1.19922 N5=29160
+       sample 30 S=72292.500 <phi2>=1.03015 N5=29160
+       sample 40 S=72292.500 <phi2>=1.02052 N5=29160
+       sample 50 S=72292.500 <phi2>=1.12345 N5=29160
+       sample 60 S=72292.500 <phi2>=1.18011 N5=29160
+       sample 70 S=72292.500 <phi2>=1.07250 N5=29160
+       sample 80 S=72292.500 <phi2>=1.18644 N5=29160
+       sample 90 S=72292.500 <phi2>=1.24165 N5=29160
+       sample 100 S=72292.500 <phi2>=1.35271 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 2.5,
+  "kappa5": 1.0,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 72292.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": 0.02480163740707462,
+  "binder_cumulant": 0.0007279787677424432,
+  "mean_acceptance": 0.5009504995251269,
+  "seed": 578
+}
+CDT EXPERIMENT COMPLETE
+== exp08 k0_2.5_k5_1.5 ==
+[1/5] Building periodic 5D simplicial geometry L=3...
+[2/5] Initial Regge action...
+       S_geom=86872.500000  {'N0': 243, 'N4': 87480, 'N5': 29160}
+[3/5] Sampling geometry (Metropolis on volume)...
+       sample 10 S=86872.500 <phi2>=0.98095 N5=29160
+       sample 20 S=86872.500 <phi2>=1.09580 N5=29160
+       sample 30 S=86872.500 <phi2>=1.15620 N5=29160
+       sample 40 S=86872.500 <phi2>=1.31649 N5=29160
+       sample 50 S=86872.500 <phi2>=1.23656 N5=29160
+       sample 60 S=86872.500 <phi2>=1.19142 N5=29160
+       sample 70 S=86872.500 <phi2>=1.37793 N5=29160
+       sample 80 S=86872.500 <phi2>=1.29313 N5=29160
+       sample 90 S=86872.500 <phi2>=1.37404 N5=29160
+       sample 100 S=86872.500 <phi2>=1.37876 N5=29160
+[4/5] Computing observables...
+[5/5] Saving...
+{
+  "L": 3,
+  "kappa0": 2.5,
+  "kappa5": 1.5,
+  "Delta": 0.5,
+  "m2": 0.5,
+  "lam": 0.1,
+  "burnin": 200,
+  "production_sweeps": 1000,
+  "samples": 100,
+  "mean_action": 86872.5,
+  "mean_N5": 29160.0,
+  "std_N5": 0.0,
+  "mean_magnetization": -0.05627967888351248,
+  "binder_cumulant": 0.4257351037887144,
+  "mean_acceptance": 0.47928798030148256,
+  "seed": 611
+}
+CDT EXPERIMENT COMPLETE

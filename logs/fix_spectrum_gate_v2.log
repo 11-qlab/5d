@@ -1,0 +1,53 @@
+=== [1/4] backup src/nx5_scalar_fem.py -> src/nx5_scalar_fem.py.pre_spectrum_gate_v2 ===
+backup created
+
+=== [2/4] patching the 'n <= 500' gate to 'n <= 100000' ===
+  replaced: 'if n <= 500 and not args.skip_spectrum:'
+         -> 'if n <= 100000 and not args.skip_spectrum:'
+
+=== [3/4] verifying the patched line ===
+298:    if n <= 100000 and not args.skip_spectrum:
+
+=== [4/4] re-running L=4 spectrum generation ===
+[1/5] Building periodic 5D simplicial geometry...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.9406698470447736e-13,
+  "minimum_mass_eigenvalue": 0.14285714285714268,
+  "status": "PASS"
+}
+[3/5] Computing generalized Laplacian spectrum...
+[4/5] Running scalar-field Monte Carlo...
+sample 1 S=339.283644 <phi2>=0.068683 accept=0.722
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "periodic_flat_Freudenthal_5D",
+  "is_full_CDT": false,
+  "L": 4,
+  "vertices": 1024,
+  "simplices": 122880,
+  "m2": 0.5,
+  "lambda": 0.1,
+  "burnin": 1,
+  "production_sweeps": 1,
+  "samples": 1,
+  "mean_phi2": 0.06868294740153642,
+  "mean_phi4": 0.013447282851052289,
+  "mean_magnetization": -0.0004093186984935448,
+  "binder_cumulant": 0.6666666666666667,
+  "mean_acceptance": 0.7216796875,
+  "geometry_tests": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 1.9406698470447736e-13,
+    "minimum_mass_eigenvalue": 0.14285714285714268,
+    "status": "PASS"
+  },
+  "seed": 521
+}
+[SUCCESS] eigenvalues.csv written with 1024 lines.

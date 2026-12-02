@@ -1,0 +1,616 @@
+                   ┌──(quantum)─(root㉿kali)-[~/projects/5d]     └─# ./run_all_new_experiments.sh
+                   ... 
+                   
+                   
+=== Running lam=2.5 seed=2026 ===
+[1/5] Building initial 5D simplicial complex...
+[2/5] Validating FEM matrices...              {
+  "K_symmetry_error": 0.0,                      "M_symmetry_error": 0.0,
+  "constant_mode_error": 7.105427357601002e-14,
+  "minimum_mass_eigenvalue": 0.25941828368555253,
+  "status": "PASS"                            }
+[3/5] Computing initial generalized Laplacian spectrum...
+[4/5] Running coupled scalar + Pachner geometry Monte Carlo...                              burn-in 24/120 N5=29160 acc_phi=0.551 acc(2,5)=0.000 acc(5,2)=0.000                         burn-in 48/120 N5=29160 acc_phi=0.486 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 72/120 N5=29160 acc_phi=0.481 acc(2,5)=0.000 acc(5,2)=0.000                         burn-in 96/120 N5=29160 acc_phi=0.490 acc(2,5)=0.000 acc(5,2)=0.000                         burn-in 120/120 N5=29160 acc_phi=0.457 acc(2,5)=0.000 acc(5,2)=0.000
+sample 1 N5=29160 N0=243 S_tot=403.3865 <phi>=-0.0539 <phi2>=0.0526 acc(2,5)=0.000 acc(5,2)=0.000
+sample 10 N5=29160 N0=243 S_tot=413.9325 <phi>=0.0649 <phi2>=0.0570 acc(2,5)=0.000 acc(5,2)=0.000                                         sample 20 N5=29160 N0=243 S_tot=405.5874 <phi>=-0.2147 <phi2>=0.0952 acc(2,5)=0.000 acc(5,2)=0.000
+sample 30 N5=29160 N0=243 S_tot=249.1191 <phi>=-0.9627 <phi2>=0.9720 acc(2,5)=0.000 acc(5,2)=0.000                                        sample 40 N5=29160 N0=243 S_tot=207.9697 <phi>=-1.1646 <phi2>=1.3920 acc(2,5)=0.000 acc(5,2)=0.000
+sample 50 N5=29160 N0=243 S_tot=202.1286 <phi>=-1.1779 <phi2>=1.4235 acc(2,5)=0.000 acc(5,2)=0.000
+sample 60 N5=29160 N0=243 S_tot=233.4220 <phi>=-1.1118 <phi2>=1.2770 acc(2,5)=0.000 acc(5,2)=0.000
+sample 70 N5=29160 N0=243 S_tot=202.4679 <phi>=-1.1259 <phi2>=1.3004 acc(2,5)=0.000 acc(5,2)=0.000
+sample 80 N5=29160 N0=243 S_tot=225.8559 <phi>=-1.0735 <phi2>=1.1914 acc(2,5)=0.000 acc(5,2)=0.000
+[5/5] Saving experimental data...                                                           EXPERIMENT COMPLETE
+{                                               "dimension": 5,                               "geometry": "dynamical_pachner_coupled_5D",
+  "L_init": 3,                                  "vertices_init": 243,                         "vertices_final": 243,
+  "n5_init": 29160,                             "n5_target": 29160,                           "n5_final": 29160,
+  "mean_n5": 29160.0,                           "std_n5": 0.0,                                "m2": -0.6,
+  "lambda": 2.5,
+  "xi": 0.15,
+  "kappa5": 0.01,
+  "gamma_vol": 0.08,                            "burnin": 120,
+  "production_sweeps": 400,
+  "samples": 80,                                "mean_phi2": 0.89362429684905,
+  "mean_magnetization": -0.7896233082279094,
+  "abs_magnetization": 0.7933036834749125,
+  "susceptibility_proxy": 55.626934075785485,
+  "binder_cumulant": 0.5110132895212363,
+  "mean_curv_phi2_cov": -0.01259226425705846,   "mean_acc_scalar": 0.4685185185185185,
+  "mean_acc_25": 0.0,                           "mean_acc_52": 0.0,
+  "seed": 2026
+}
+Experiment 13 complete. Results saved under results/exp13_quartic_scan/
+Traceback (most recent call last):              File "/root/projects/5d/analyze_ensembles.py", line 144, in <module>                          main()
+    ~~~~^^                                      File "/root/projects/5d/analyze_ensembles.py", line 125, in main                              rows = analyze_dir(args.root)
+  File "/root/projects/5d/analyze_ensembles.py", line 88, in analyze_dir
+    sem_phi2 = (std_phi2 / math.sqrt(neff_phi2)) if std_phi2 is not None and neff_mag > 0 else None                                                                            ^^^^^^^^^NameError: name 'neff_phi2' is not defined                                                  ┌──(quantum)─(root㉿kali)-[~/projects/5d]     └─#
+    
+    
+    
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# cd ~/projects/5d && python3 ./analyze_ensembles.py --root results --out-json results/ensemble_report.json --out-csv results/ensemble_report.csv && python3 ./rank_5d_anomalies.py --root results --out results/anomalies_rank.json                                              
+Traceback (most recent call last):
+  File "/root/projects/5d/./analyze_ensembles.py", line 144, in <module>
+    main()
+    ~~~~^^
+  File "/root/projects/5d/./analyze_ensembles.py", line 125, in main
+    rows = analyze_dir(args.root)
+  File "/root/projects/5d/./analyze_ensembles.py", line 88, in analyze_dir
+    sem_phi2 = (std_phi2 / math.sqrt(neff_phi2)) if std_phi2 is not None and neff_mag > 0 else None
+                                     ^^^^^^^^^
+NameError: name 'neff_phi2' is not defined
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# cd ~/projects/5d && ./exp_demand_defect_burst.sh                                        
+
+{
+  "mode": "on_demand_5d_probe",
+  "params": {
+    "L": 3,
+    "m2": -0.5,
+    "lam": 0.2,
+    "xi": 1.2,
+    "kappa5": 0.01,
+    "gamma_vol": 0.06,
+    "pin_strength": 2.5,
+    "slices": 3,
+    "seed": 2026
+  },
+  "geometry_check": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 8.171241461241152e-14,
+    "minimum_mass_eigenvalue": 0.26121579765824826,
+    "status": "PASS"
+  },
+  "samples": 60,
+  "n5_init": 29160,
+  "n5_final": 29160,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "mean_phi2": 12.820363331652329,
+  "abs_magnetization": 3.5276577682377743,
+  "mean_slice_anisotropy": 0.16666681720078058
+}
+Demand defect burst complete.
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─#
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# cd ~/projects/5d && ./exp_demand_quench.sh                                              
+=== Quench probe: hot_0.05 ===
+{
+  "mode": "on_demand_5d_probe",
+  "params": {
+    "L": 3,
+    "m2": -0.7,
+    "lam": 0.25,
+    "xi": 0.3,
+    "kappa5": 0.01,
+    "gamma_vol": 0.08,
+    "pin_strength": 0.0,
+    "slices": 3,
+    "seed": 521
+  },
+  "geometry_check": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 5.684341886080802e-14,
+    "minimum_mass_eigenvalue": 0.2580274182328288,
+    "status": "PASS"
+  },
+  "samples": 50,
+  "n5_init": 29160,
+  "n5_final": 29160,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "mean_phi2": 13.049203589999705,
+  "abs_magnetization": 3.4718266691658126,
+  "mean_slice_anisotropy": 0.16668971955494588
+}
+=== Quench probe: cold_1.50 ===
+{
+  "mode": "on_demand_5d_probe",
+  "params": {
+    "L": 3,
+    "m2": -0.7,
+    "lam": 0.25,
+    "xi": 0.3,
+    "kappa5": 0.01,
+    "gamma_vol": 0.08,
+    "pin_strength": 0.0,
+    "slices": 3,
+    "seed": 521
+  },
+  "geometry_check": {
+    "K_symmetry_error": 0.0,
+    "M_symmetry_error": 0.0,
+    "constant_mode_error": 5.684341886080802e-14,
+    "minimum_mass_eigenvalue": 0.2580274182328288,
+    "status": "PASS"
+  },
+  "samples": 50,
+  "n5_init": 29160,
+  "n5_final": 29160,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "mean_phi2": 13.242514777032023,
+  "abs_magnetization": 3.5274520148824253,
+  "mean_slice_anisotropy": 0.16668971955494588
+}
+Demand quench experiment complete.
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# cd ~/projects/5d && ./exp20_defect_backreaction.sh                                      
+=== [EXP20] pin=0.0 xi=-0.5 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 0.0,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": -0.5,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004211560111611182,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=0.0 xi=0.0 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 0.0,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.0,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004189487653658404,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=0.0 xi=0.6 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 0.0,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.6,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004860767227173441,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=0.5 xi=-0.5 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 0.5,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": -0.5,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004207535216104202,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=0.5 xi=0.0 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 0.5,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.0,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004164489536253916,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=0.5 xi=0.6 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 0.5,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.6,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004266518318110968,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=1.2 xi=-0.5 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 1.2,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": -0.5,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004194161532779369,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=1.2 xi=0.0 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 1.2,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.0,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004162812753648915,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=1.2 xi=0.6 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 1.2,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.6,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004265213672120718,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=2.0 xi=-0.5 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 2.0,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": -0.5,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004184998637304474,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=2.0 xi=0.0 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 2.0,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.0,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004163596174834164,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+=== [EXP20] pin=2.0 xi=0.6 ===
+{
+  "dimension": 5,
+  "geometry": "defect_pinned_pachner_5D",
+  "L": 3,
+  "pin_strength": 2.0,
+  "pin_width": 0.85,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.6,
+  "samples": 70,
+  "mean_ipr_phi2": 0.004267422199139645,
+  "baseline_uniform_ipr": 0.00411522633744856,
+  "mean_core_minus_bulk_curv": -0.6766651711374658,
+  "seed": 521
+}
+Experiment 20 complete.
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# cd ~/projects/5d && ./exp19_foliation_anisotropy.sh                                     
+=== [EXP19] loose_vol seed=521 ===
+{
+  "dimension": 5,
+  "geometry": "foliated_pachner_coupled_5D",
+  "L": 3,
+  "n_slices": 3,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.3,
+  "kappa5": 0.02,
+  "gamma_vol": 0.02,
+  "samples": 80,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "mean_norm_slice_entropy": 0.6309087697670109,
+  "mean_slice_anisotropy": 0.1666897195549459,
+  "max_slice_anisotropy": 0.1666897195549459,
+  "seed": 521
+}
+=== [EXP19] loose_vol seed=2026 ===
+{
+  "dimension": 5,
+  "geometry": "foliated_pachner_coupled_5D",
+  "L": 3,
+  "n_slices": 3,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.3,
+  "kappa5": 0.02,
+  "gamma_vol": 0.02,
+  "samples": 80,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "mean_norm_slice_entropy": 0.6309296165493951,
+  "mean_slice_anisotropy": 0.16666681720078055,
+  "max_slice_anisotropy": 0.16666681720078053,
+  "seed": 2026
+}
+=== [EXP19] tight_vol seed=521 ===
+{
+  "dimension": 5,
+  "geometry": "foliated_pachner_coupled_5D",
+  "L": 3,
+  "n_slices": 3,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.3,
+  "kappa5": 0.0,
+  "gamma_vol": 0.3,
+  "samples": 80,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "mean_norm_slice_entropy": 0.6309087697670109,
+  "mean_slice_anisotropy": 0.1666897195549459,
+  "max_slice_anisotropy": 0.1666897195549459,
+  "seed": 521
+}
+=== [EXP19] tight_vol seed=2026 ===
+{
+  "dimension": 5,
+  "geometry": "foliated_pachner_coupled_5D",
+  "L": 3,
+  "n_slices": 3,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.3,
+  "kappa5": 0.0,
+  "gamma_vol": 0.3,
+  "samples": 80,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "mean_norm_slice_entropy": 0.6309296165493951,
+  "mean_slice_anisotropy": 0.16666681720078055,
+  "max_slice_anisotropy": 0.16666681720078053,
+  "seed": 2026
+}
+Experiment 19 complete.
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# cd ~/projects/5d && ./exp18_volume_target_scan.sh                                       
+=== Running n5-target=29140 ===
+[1/5] Building initial 5D simplicial complex...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 5.684341886080802e-14,
+  "minimum_mass_eigenvalue": 0.2580274182328288,
+  "status": "PASS"
+}
+[3/5] Computing initial generalized Laplacian spectrum...
+[4/5] Running coupled scalar + Pachner geometry Monte Carlo...
+burn-in 20/100 N5=29160 acc_phi=0.486 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 40/100 N5=29160 acc_phi=0.560 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 60/100 N5=29160 acc_phi=0.502 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 80/100 N5=29160 acc_phi=0.486 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 100/100 N5=29160 acc_phi=0.494 acc(2,5)=0.000 acc(5,2)=0.000
+sample 1 N5=29160 N0=243 S_tot=-36.9103 <phi>=0.9855 <phi2>=1.0324 acc(2,5)=0.000 acc(5,2)=0.000
+sample 10 N5=29160 N0=243 S_tot=-962.2190 <phi>=2.6012 <phi2>=6.8084 acc(2,5)=0.000 acc(5,2)=0.000
+sample 20 N5=29160 N0=243 S_tot=-1187.3978 <phi>=3.3042 <phi2>=10.9593 acc(2,5)=0.000 acc(5,2)=0.000
+sample 30 N5=29160 N0=243 S_tot=-1171.2506 <phi>=3.3516 <phi2>=11.2793 acc(2,5)=0.000 acc(5,2)=0.000
+sample 40 N5=29160 N0=243 S_tot=-1167.4123 <phi>=3.3814 <phi2>=11.4799 acc(2,5)=0.000 acc(5,2)=0.000
+sample 50 N5=29160 N0=243 S_tot=-1177.7067 <phi>=3.3330 <phi2>=11.1533 acc(2,5)=0.000 acc(5,2)=0.000
+sample 60 N5=29160 N0=243 S_tot=-1171.3586 <phi>=3.3914 <phi2>=11.5479 acc(2,5)=0.000 acc(5,2)=0.000
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "dynamical_pachner_coupled_5D",
+  "L_init": 3,
+  "vertices_init": 243,
+  "vertices_final": 243,
+  "n5_init": 29160,
+  "n5_target": 29140,
+  "n5_final": 29160,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.2,
+  "kappa5": 0.0,
+  "gamma_vol": 0.15,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 9.74336942042371,
+  "mean_magnetization": 3.0500590045969087,
+  "abs_magnetization": 3.0500590045969087,
+  "susceptibility_proxy": 96.09645725300577,
+  "binder_cumulant": 0.6345136771168782,
+  "mean_curv_phi2_cov": -0.16926622911894146,
+  "mean_acc_scalar": 0.4964334705075446,
+  "mean_acc_25": 0.0,
+  "mean_acc_52": 0.0,
+  "seed": 521
+}
+=== Running n5-target=29160 ===
+[1/5] Building initial 5D simplicial complex...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 5.684341886080802e-14,
+  "minimum_mass_eigenvalue": 0.2580274182328288,
+  "status": "PASS"
+}
+[3/5] Computing initial generalized Laplacian spectrum...
+[4/5] Running coupled scalar + Pachner geometry Monte Carlo...
+burn-in 20/100 N5=29160 acc_phi=0.486 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 40/100 N5=29160 acc_phi=0.560 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 60/100 N5=29160 acc_phi=0.502 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 80/100 N5=29160 acc_phi=0.486 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 100/100 N5=29160 acc_phi=0.494 acc(2,5)=0.000 acc(5,2)=0.000
+sample 1 N5=29160 N0=243 S_tot=-66.9103 <phi>=0.9855 <phi2>=1.0324 acc(2,5)=0.000 acc(5,2)=0.000
+sample 10 N5=29160 N0=243 S_tot=-992.2190 <phi>=2.6012 <phi2>=6.8084 acc(2,5)=0.000 acc(5,2)=0.000
+sample 20 N5=29160 N0=243 S_tot=-1217.3978 <phi>=3.3042 <phi2>=10.9593 acc(2,5)=0.000 acc(5,2)=0.000
+sample 30 N5=29160 N0=243 S_tot=-1201.2506 <phi>=3.3516 <phi2>=11.2793 acc(2,5)=0.000 acc(5,2)=0.000
+sample 40 N5=29160 N0=243 S_tot=-1197.4123 <phi>=3.3814 <phi2>=11.4799 acc(2,5)=0.000 acc(5,2)=0.000
+sample 50 N5=29160 N0=243 S_tot=-1207.7067 <phi>=3.3330 <phi2>=11.1533 acc(2,5)=0.000 acc(5,2)=0.000
+sample 60 N5=29160 N0=243 S_tot=-1201.3586 <phi>=3.3914 <phi2>=11.5479 acc(2,5)=0.000 acc(5,2)=0.000
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "dynamical_pachner_coupled_5D",
+  "L_init": 3,
+  "vertices_init": 243,
+  "vertices_final": 243,
+  "n5_init": 29160,
+  "n5_target": 29160,
+  "n5_final": 29160,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.2,
+  "kappa5": 0.0,
+  "gamma_vol": 0.15,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 9.74336942042371,
+  "mean_magnetization": 3.0500590045969087,
+  "abs_magnetization": 3.0500590045969087,
+  "susceptibility_proxy": 96.09645725300577,
+  "binder_cumulant": 0.6345136771168782,
+  "mean_curv_phi2_cov": -0.16926622911894146,
+  "mean_acc_scalar": 0.4964334705075446,
+  "mean_acc_25": 0.0,
+  "mean_acc_52": 0.0,
+  "seed": 521
+}
+=== Running n5-target=29180 ===
+[1/5] Building initial 5D simplicial complex...
+[2/5] Validating FEM matrices...
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 5.684341886080802e-14,
+  "minimum_mass_eigenvalue": 0.2580274182328288,
+  "status": "PASS"
+}
+[3/5] Computing initial generalized Laplacian spectrum...
+[4/5] Running coupled scalar + Pachner geometry Monte Carlo...
+burn-in 20/100 N5=29160 acc_phi=0.486 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 40/100 N5=29160 acc_phi=0.560 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 60/100 N5=29160 acc_phi=0.502 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 80/100 N5=29160 acc_phi=0.486 acc(2,5)=0.000 acc(5,2)=0.000
+burn-in 100/100 N5=29160 acc_phi=0.494 acc(2,5)=0.000 acc(5,2)=0.000
+sample 1 N5=29160 N0=243 S_tot=-36.9103 <phi>=0.9855 <phi2>=1.0324 acc(2,5)=0.000 acc(5,2)=0.000
+sample 10 N5=29160 N0=243 S_tot=-962.2190 <phi>=2.6012 <phi2>=6.8084 acc(2,5)=0.000 acc(5,2)=0.000
+sample 20 N5=29160 N0=243 S_tot=-1187.3978 <phi>=3.3042 <phi2>=10.9593 acc(2,5)=0.000 acc(5,2)=0.000
+sample 30 N5=29160 N0=243 S_tot=-1171.2506 <phi>=3.3516 <phi2>=11.2793 acc(2,5)=0.000 acc(5,2)=0.000
+sample 40 N5=29160 N0=243 S_tot=-1167.4123 <phi>=3.3814 <phi2>=11.4799 acc(2,5)=0.000 acc(5,2)=0.000
+sample 50 N5=29160 N0=243 S_tot=-1177.7067 <phi>=3.3330 <phi2>=11.1533 acc(2,5)=0.000 acc(5,2)=0.000
+sample 60 N5=29160 N0=243 S_tot=-1171.3586 <phi>=3.3914 <phi2>=11.5479 acc(2,5)=0.000 acc(5,2)=0.000
+[5/5] Saving experimental data...
+
+EXPERIMENT COMPLETE
+{
+  "dimension": 5,
+  "geometry": "dynamical_pachner_coupled_5D",
+  "L_init": 3,
+  "vertices_init": 243,
+  "vertices_final": 243,
+  "n5_init": 29160,
+  "n5_target": 29180,
+  "n5_final": 29160,
+  "mean_n5": 29160.0,
+  "std_n5": 0.0,
+  "m2": -0.5,
+  "lambda": 0.25,
+  "xi": 0.2,
+  "kappa5": 0.0,
+  "gamma_vol": 0.15,
+  "burnin": 100,
+  "production_sweeps": 300,
+  "samples": 60,
+  "mean_phi2": 9.74336942042371,
+  "mean_magnetization": 3.0500590045969087,
+  "abs_magnetization": 3.0500590045969087,
+  "susceptibility_proxy": 96.09645725300577,
+  "binder_cumulant": 0.6345136771168782,
+  "mean_curv_phi2_cov": -0.16926622911894146,
+  "mean_acc_scalar": 0.4964334705075446,
+  "mean_acc_25": 0.0,
+  "mean_acc_52": 0.0,
+  "seed": 521
+}
+Experiment 18 complete. Results under results/exp18_volume_target_scan/
+    
+    
+    
+    

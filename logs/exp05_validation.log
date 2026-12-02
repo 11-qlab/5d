@@ -1,0 +1,166 @@
+===== NX5 FILES =====
+./commands.txt
+./commands.txt.bak
+./experiments/run_scan.sh
+./experiments/run_spectral.sh
+./logs/exp01_geometry_test.log
+./logs/exp02_scalar_field.log
+./logs/exp03_parameter_scan.log
+./logs/exp04_spectral.log
+./logs/exp05_validation.log
+./results/exp01/correlator.csv
+./results/exp01/eigenvalues.csv
+./results/exp01/geometry_tests.json
+./results/exp01/observables.csv
+./results/exp01/spectral_dimension.csv
+./results/exp01/summary.json
+./results/exp02/correlator.csv
+./results/exp02/eigenvalues.csv
+./results/exp02/geometry_tests.json
+./results/exp02/observables.csv
+./results/exp02/spectral_dimension.csv
+./results/exp02/summary.json
+./results/exp04_spectral/correlator.csv
+./results/exp04_spectral/eigenvalues.csv
+./results/exp04_spectral/geometry_tests.json
+./results/exp04_spectral/observables.csv
+./results/exp04_spectral/spectral_dimension.csv
+./results/exp04_spectral/summary.json
+./src/nx5_scalar_fem.py
+./validation/audit.sh
+
+===== PYTHON =====
+Python 3.13.15
+
+===== NUMPY =====
+2.5.4
+
+===== RESULTS =====
+results/exp01/summary.json
+results/scan/m2_0.1_lambda_0.0/summary.json
+results/scan/m2_0.1_lambda_0.1/summary.json
+results/scan/m2_0.1_lambda_0.5/summary.json
+results/scan/m2_0.1_lambda_1.0/summary.json
+results/scan/m2_0.5_lambda_0.0/summary.json
+results/scan/m2_0.5_lambda_0.1/summary.json
+results/scan/m2_0.5_lambda_0.5/summary.json
+results/scan/m2_0.5_lambda_1.0/summary.json
+results/scan/m2_1.0_lambda_0.0/summary.json
+results/scan/m2_1.0_lambda_0.1/summary.json
+results/scan/m2_1.0_lambda_0.5/summary.json
+results/scan/m2_1.0_lambda_1.0/summary.json
+results/exp02/summary.json
+results/exp04_spectral/summary.json
+
+===== GEOMETRY TESTS =====
+---- results/exp01/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_0.1_lambda_0.0/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_0.1_lambda_0.1/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_0.1_lambda_0.5/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_0.1_lambda_1.0/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_0.5_lambda_0.0/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_0.5_lambda_0.1/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_0.5_lambda_0.5/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_0.5_lambda_1.0/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_1.0_lambda_0.0/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_1.0_lambda_0.1/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_1.0_lambda_0.5/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/scan/m2_1.0_lambda_1.0/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/exp02/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}---- results/exp04_spectral/geometry_tests.json
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+===== SHA256 =====
+6ffba0a5b792b74205f50427bfcb0647c8da36dcafa0da33c2a93a34f0f41c10  experiments/run_scan.sh
+7ebe771df8e1135d979fd6abf5ca12d5fe4d0b955cafe6c344dc241a6756740e  experiments/run_spectral.sh
+d6e9aca1dd41309e8ea87b4464d097e5c5d4ddfc2025849ecc9c861fe9ab9b20  src/nx5_scalar_fem.py
+2abe559ed91abf82c533d9720c32e8cf1f1b6e6209a320bafd80801594d6cf29  validation/audit.sh

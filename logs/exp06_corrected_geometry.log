@@ -1,0 +1,14 @@
+NX5 self-test
+Affine patch maximum energy error: 1.0408340855860843e-17
+Vertices: 243
+5-simplices: 29160
+Minimum eigenvalue: 0.0
+Maximum eigenvalue: 105.00000000000077
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.9451107391432743e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+SELF-TEST PASSED

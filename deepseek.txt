@@ -1,0 +1,714 @@
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# CFG=/root/projects/CDT4D-lab/results/e011/chunk-025.4sx3p1
+CDT_MASS=1.0d0 CDT_SCALE=1.0d0 CDT_NSRC=20 CDT_NTHERM=500 CDT_NMEAS=10 \
+  bash ~/projects/CDT4D-lab/independent/NX02-simplex/src/run-simplex-sf.sh \
+    "$CFG" /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m1.0-deep.csv 2>&1 \
+  | grep -E "accept=|wrote"
+
+head -8 /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m1.0-deep.csv
+
+    25: accept=61.6%
+    50: accept=61.7%
+    75: accept=61.6%
+    100: accept=61.6%
+    125: accept=61.6%
+    150: accept=61.6%
+    175: accept=61.7%
+    200: accept=61.7%
+    225: accept=61.6%
+    250: accept=61.6%
+    275: accept=61.7%
+    300: accept=61.7%
+    325: accept=61.7%
+    350: accept=61.6%
+    375: accept=61.6%
+    400: accept=61.6%
+    425: accept=61.7%
+    450: accept=61.6%
+    475: accept=61.6%
+    500: accept=61.7%
+    save 3/10: accept=61.6%
+    save 6/10: accept=61.7%
+    save 9/10: accept=61.6%
+[simplex] wrote /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m1.0-deep.csv
+r,phi_phi,n_samples
+0,1.8150044916d-1,200
+1,2.9633791255d-2,1000
+2,1.0887544657d-2,2850
+3,1.4035586091d-3,6432
+4,1.8548683403d-3,13080
+5,5.6478802195d-4,24730
+6,-4.4126603567d-4,43976
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─#
+
+
+             ┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# CFG=/root/projects/CDT4D-lab/results/e011/chunk-025.4sx3p1
+OUT=/root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m0.1-deep.csv
+
+CDT_MASS=0.1d0 CDT_SCALE=1.0d0 CDT_NSRC=20 CDT_NTHERM=1000 CDT_NMEAS=10 \
+  bash ~/projects/CDT4D-lab/independent/NX02-simplex/src/run-simplex-sf.sh \
+    "$CFG" "$OUT" 2>&1 | grep -E "accept=|wrote"
+
+head -10 "$OUT"
+
+    25: accept=64.7%
+    50: accept=64.8%
+    75: accept=64.8%
+    100: accept=64.9%
+    125: accept=64.7%
+    150: accept=64.7%
+    175: accept=64.8%
+    200: accept=64.8%
+    225: accept=64.8%
+    250: accept=64.8%
+    275: accept=64.8%
+    300: accept=64.7%
+    325: accept=64.8%
+    350: accept=64.7%
+    375: accept=64.8%
+    400: accept=64.7%
+    425: accept=64.7%
+    450: accept=64.7%
+    475: accept=64.7%
+    500: accept=64.7%
+    525: accept=64.7%
+    550: accept=64.8%
+    575: accept=64.8%
+    600: accept=64.7%
+    625: accept=64.8%
+    650: accept=64.8%
+    675: accept=64.8%
+    700: accept=64.8%
+    725: accept=64.7%
+    750: accept=64.7%
+    775: accept=64.7%
+    800: accept=64.7%
+    825: accept=64.8%
+    850: accept=64.8%
+    875: accept=64.8%
+    900: accept=64.8%
+    925: accept=64.8%
+    950: accept=64.8%
+    975: accept=64.8%
+    1000: accept=64.7%
+    save 3/10: accept=64.7%
+    save 6/10: accept=64.7%
+    save 9/10: accept=64.8%
+[simplex] wrote /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m0.1-deep.csv
+r,phi_phi,n_samples
+0,2.0571341648d-1,200
+1,5.3671466667d-2,1000
+2,1.5892687540d-2,2817
+3,3.1152357101d-5,6501
+4,-3.4459332065d-3,13236
+5,-2.7406913859d-4,24957
+6,4.4109762046d-3,44336
+7,1.5079948972d-3,75490
+8,1.5298702992d-3,124835
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─#
+
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# CFG=/root/projects/CDT4D-lab/results/e011/chunk-025.4sx3p1
+OUT=/root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m0.1-10k.csv
+
+CDT_MASS=0.1d0 CDT_SCALE=1.0d0 CDT_NSRC=20 CDT_NTHERM=10000 CDT_NMEAS=15 \
+  bash ~/projects/CDT4D-lab/independent/NX02-simplex/src/run-simplex-sf.sh \
+    "$CFG" "$OUT" 2>&1 | grep -E "accept=|wrote"
+
+head -20 "$OUT"
+    25: accept=64.7%
+    50: accept=64.7%
+    75: accept=64.8%
+    100: accept=64.8%
+    125: accept=64.7%
+    150: accept=64.7%
+    175: accept=64.7%
+    200: accept=64.7%
+    225: accept=64.7%
+    250: accept=64.7%
+    275: accept=64.8%
+    300: accept=64.7%
+    325: accept=64.7%
+    350: accept=64.7%
+    375: accept=64.7%
+    400: accept=64.8%
+    425: accept=64.7%
+    450: accept=64.7%
+    475: accept=64.8%
+    500: accept=64.8%
+    525: accept=64.8%
+    550: accept=64.7%
+    575: accept=64.8%
+    600: accept=64.8%
+    625: accept=64.8%
+    650: accept=64.8%
+    675: accept=64.8%
+    700: accept=64.8%
+    725: accept=64.8%
+    750: accept=64.7%
+    775: accept=64.8%
+    800: accept=64.8%
+    825: accept=64.8%
+    850: accept=64.8%
+    875: accept=64.8%
+    900: accept=64.7%
+    925: accept=64.8%
+    950: accept=64.8%
+    975: accept=64.8%
+    1000: accept=64.8%
+    1025: accept=64.7%
+    1050: accept=64.8%
+    1075: accept=64.8%
+    1100: accept=64.8%
+    1125: accept=64.8%
+    1150: accept=64.7%
+    1175: accept=64.8%
+    1200: accept=64.7%
+    1225: accept=64.7%
+    1250: accept=64.8%
+    1275: accept=64.7%
+    1300: accept=64.7%
+    1325: accept=64.7%
+    1350: accept=64.8%
+    1375: accept=64.8%
+    1400: accept=64.8%
+    1425: accept=64.7%
+    1450: accept=64.8%
+    1475: accept=64.7%
+    1500: accept=64.8%
+    1525: accept=64.8%
+    1550: accept=64.7%
+    1575: accept=64.7%
+    1600: accept=64.7%
+    1625: accept=64.8%
+    1650: accept=64.7%
+    1675: accept=64.7%
+    1700: accept=64.7%
+    1725: accept=64.8%
+    1750: accept=64.7%
+    1775: accept=64.8%
+    1800: accept=64.7%
+    1825: accept=64.8%
+    1850: accept=64.9%
+    1875: accept=64.7%
+    1900: accept=64.7%
+    1925: accept=64.7%
+    1950: accept=64.7%
+    1975: accept=64.7%
+    2000: accept=64.7%
+    2025: accept=64.8%
+    2050: accept=64.7%
+    2075: accept=64.8%
+    2100: accept=64.8%
+    2125: accept=64.8%
+    2150: accept=64.8%
+    2175: accept=64.8%
+    2200: accept=64.8%
+    2225: accept=64.8%
+    2250: accept=64.8%
+    2275: accept=64.8%
+    2300: accept=64.7%
+    2325: accept=64.8%
+    2350: accept=64.8%
+    2375: accept=64.7%
+    2400: accept=64.8%
+    2425: accept=64.7%
+    2450: accept=64.8%
+    2475: accept=64.8%
+    2500: accept=64.8%
+    2525: accept=64.7%
+    2550: accept=64.8%
+    2575: accept=64.8%
+    2600: accept=64.8%
+    2625: accept=64.8%
+    2650: accept=64.8%
+    2675: accept=64.8%
+    2700: accept=64.8%
+    2725: accept=64.9%
+    2750: accept=64.7%
+    2775: accept=64.8%
+    2800: accept=64.7%
+    2825: accept=64.7%
+    2850: accept=64.7%
+    2875: accept=64.8%
+    2900: accept=64.8%
+    2925: accept=64.7%
+    2950: accept=64.8%
+    2975: accept=64.7%
+    3000: accept=64.8%
+    3025: accept=64.8%
+    3050: accept=64.8%
+    3075: accept=64.8%
+    3100: accept=64.8%
+    3125: accept=64.8%
+    3150: accept=64.8%
+    3175: accept=64.8%
+    3200: accept=64.8%
+    3225: accept=64.8%
+    3250: accept=64.8%
+    3275: accept=64.7%
+    3300: accept=64.8%
+    3325: accept=64.7%
+    3350: accept=64.7%
+    3375: accept=64.7%
+    3400: accept=64.7%
+    3425: accept=64.7%
+    3450: accept=64.8%
+    3475: accept=64.7%
+    3500: accept=64.8%
+    3525: accept=64.8%
+    3550: accept=64.8%
+    3575: accept=64.8%
+    3600: accept=64.8%
+    3625: accept=64.7%
+    3650: accept=64.8%
+    3675: accept=64.8%
+    3700: accept=64.7%
+    3725: accept=64.8%
+    3750: accept=64.7%
+    3775: accept=64.7%
+    3800: accept=64.7%
+    3825: accept=64.8%
+    3850: accept=64.8%
+    3875: accept=64.8%
+    3900: accept=64.7%
+    3925: accept=64.8%
+    3950: accept=64.7%
+    3975: accept=64.8%
+    4000: accept=64.7%
+    4025: accept=64.8%
+    4050: accept=64.8%
+    4075: accept=64.8%
+    4100: accept=64.7%
+    4125: accept=64.8%
+    4150: accept=64.7%
+    4175: accept=64.7%
+    4200: accept=64.8%
+    4225: accept=64.8%
+    4250: accept=64.7%
+    4275: accept=64.7%
+    4300: accept=64.8%
+    4325: accept=64.7%
+    4350: accept=64.8%
+    4375: accept=64.8%
+    4400: accept=64.7%
+    4425: accept=64.8%
+    4450: accept=64.8%
+    4475: accept=64.8%
+    4500: accept=64.8%
+    4525: accept=64.7%
+    4550: accept=64.8%
+    4575: accept=64.8%
+    4600: accept=64.7%
+    4625: accept=64.8%
+    4650: accept=64.8%
+    4675: accept=64.8%
+    4700: accept=64.8%
+    4725: accept=64.8%
+    4750: accept=64.7%
+    4775: accept=64.8%
+    4800: accept=64.7%
+    4825: accept=64.7%
+    4850: accept=64.8%
+    4875: accept=64.7%
+    4900: accept=64.7%
+    4925: accept=64.8%
+    4950: accept=64.8%
+    4975: accept=64.7%
+    5000: accept=64.8%
+    5025: accept=64.8%
+    5050: accept=64.8%
+    5075: accept=64.8%
+    5100: accept=64.8%
+    5125: accept=64.7%
+    5150: accept=64.8%
+    5175: accept=64.7%
+    5200: accept=64.7%
+    5225: accept=64.7%
+    5250: accept=64.8%
+    5275: accept=64.8%
+    5300: accept=64.8%
+    5325: accept=64.8%
+    5350: accept=64.7%
+    5375: accept=64.8%
+    5400: accept=64.8%
+    5425: accept=64.7%
+    5450: accept=64.8%
+    5475: accept=64.7%
+    5500: accept=64.8%
+    5525: accept=64.8%
+    5550: accept=64.7%
+    5575: accept=64.7%
+    5600: accept=64.9%
+    5625: accept=64.8%
+    5650: accept=64.8%
+    5675: accept=64.8%
+    5700: accept=64.8%
+    5725: accept=64.7%
+    5750: accept=64.7%
+    5775: accept=64.7%
+    5800: accept=64.8%
+    5825: accept=64.7%
+    5850: accept=64.8%
+    5875: accept=64.8%
+    5900: accept=64.8%
+    5925: accept=64.8%
+    5950: accept=64.6%
+    5975: accept=64.8%
+    6000: accept=64.8%
+    6025: accept=64.7%
+    6050: accept=64.7%
+    6075: accept=64.8%
+    6100: accept=64.7%
+    6125: accept=64.8%
+    6150: accept=64.8%
+    6175: accept=64.8%
+    6200: accept=64.7%
+    6225: accept=64.7%
+    6250: accept=64.7%
+    6275: accept=64.8%
+    6300: accept=64.8%
+    6325: accept=64.8%
+    6350: accept=64.8%
+    6375: accept=64.7%
+    6400: accept=64.7%
+    6425: accept=64.7%
+    6450: accept=64.8%
+    6475: accept=64.8%
+    6500: accept=64.7%
+    6525: accept=64.8%
+    6550: accept=64.8%
+    6575: accept=64.8%
+    6600: accept=64.7%
+    6625: accept=64.7%
+    6650: accept=64.7%
+    6675: accept=64.8%
+    6700: accept=64.7%
+    6725: accept=64.8%
+    6750: accept=64.7%
+    6775: accept=64.7%
+    6800: accept=64.7%
+    6825: accept=64.8%
+    6850: accept=64.7%
+    6875: accept=64.8%
+    6900: accept=64.7%
+    6925: accept=64.8%
+    6950: accept=64.8%
+    6975: accept=64.8%
+    7000: accept=64.7%
+    7025: accept=64.7%
+    7050: accept=64.7%
+    7075: accept=64.8%
+    7100: accept=64.7%
+    7125: accept=64.8%
+    7150: accept=64.7%
+    7175: accept=64.8%
+    7200: accept=64.8%
+    7225: accept=64.7%
+    7250: accept=64.8%
+    7275: accept=64.8%
+    7300: accept=64.8%
+    7325: accept=64.7%
+    7350: accept=64.8%
+    7375: accept=64.8%
+    7400: accept=64.7%
+    7425: accept=64.8%
+    7450: accept=64.7%
+    7475: accept=64.8%
+    7500: accept=64.8%
+    7525: accept=64.7%
+    7550: accept=64.7%
+    7575: accept=64.8%
+    7600: accept=64.8%
+    7625: accept=64.8%
+    7650: accept=64.8%
+    7675: accept=64.8%
+    7700: accept=64.8%
+    7725: accept=64.8%
+    7750: accept=64.8%
+    7775: accept=64.7%
+    7800: accept=64.8%
+    7825: accept=64.7%
+    7850: accept=64.8%
+    7875: accept=64.7%
+    7900: accept=64.7%
+    7925: accept=64.8%
+    7950: accept=64.8%
+    7975: accept=64.8%
+    8000: accept=64.8%
+    8025: accept=64.7%
+    8050: accept=64.7%
+    8075: accept=64.8%
+    8100: accept=64.7%
+    8125: accept=64.7%
+    8150: accept=64.8%
+    8175: accept=64.7%
+    8200: accept=64.7%
+    8225: accept=64.8%
+    8250: accept=64.7%
+    8275: accept=64.8%
+    8300: accept=64.8%
+    8325: accept=64.8%
+    8350: accept=64.7%
+    8375: accept=64.7%
+    8400: accept=64.8%
+    8425: accept=64.7%
+    8450: accept=64.8%
+    8475: accept=64.7%
+    8500: accept=64.7%
+    8525: accept=64.7%
+    8550: accept=64.8%
+    8575: accept=64.8%
+    8600: accept=64.7%
+    8625: accept=64.7%
+    8650: accept=64.7%
+    8675: accept=64.8%
+    8700: accept=64.8%
+    8725: accept=64.7%
+    8750: accept=64.8%
+    8775: accept=64.8%
+    8800: accept=64.8%
+    8825: accept=64.8%
+    8850: accept=64.8%
+    8875: accept=64.7%
+    8900: accept=64.8%
+    8925: accept=64.8%
+    8950: accept=64.8%
+    8975: accept=64.8%
+    9000: accept=64.7%
+    9025: accept=64.8%
+    9050: accept=64.8%
+    9075: accept=64.8%
+    9100: accept=64.8%
+    9125: accept=64.8%
+    9150: accept=64.7%
+    9175: accept=64.8%
+    9200: accept=64.7%
+    9225: accept=64.8%
+    9250: accept=64.8%
+    9275: accept=64.7%
+    9300: accept=64.7%
+    9325: accept=64.8%
+    9350: accept=64.7%
+    9375: accept=64.7%
+    9400: accept=64.8%
+    9425: accept=64.7%
+    9450: accept=64.8%
+    9475: accept=64.8%
+    9500: accept=64.8%
+    9525: accept=64.7%
+    9550: accept=64.8%
+    9575: accept=64.8%
+    9600: accept=64.8%
+    9625: accept=64.7%
+    9650: accept=64.8%
+    9675: accept=64.8%
+    9700: accept=64.8%
+    9725: accept=64.7%
+    9750: accept=64.7%
+    9775: accept=64.8%
+    9800: accept=64.7%
+    9825: accept=64.7%
+    9850: accept=64.8%
+    9875: accept=64.7%
+    9900: accept=64.8%
+    9925: accept=64.8%
+    9950: accept=64.7%
+    9975: accept=64.8%
+    10000: accept=64.7%
+    save 3/15: accept=64.8%
+    save 6/15: accept=64.8%
+    save 9/15: accept=64.7%
+    save 12/15: accept=64.8%
+    save 15/15: accept=64.8%
+[simplex] wrote /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m0.1-10k.csv
+r,phi_phi,n_samples
+0,1.7844279958d-1,300
+1,4.2338507235d-2,1500
+2,1.1872401689d-2,4160
+3,5.5802658818d-3,9322
+4,2.3119741205d-3,18901
+5,4.8054328730d-4,35189
+6,2.6886429305d-5,61720
+7,8.4608823968d-4,104851
+8,1.0271775581d-4,172659
+9,4.4440716743d-4,276334
+10,2.2572827559d-4,431435
+11,-6.7582039620d-4,660495
+12,-1.3257382761d-4,994834
+13,-2.8596320114d-5,1480888
+14,2.6456085037d-5,2171543
+15,-8.0215201012d-5,3132909
+16,1.3845862311d-4,4458312
+17,2.7932335094d-5,6250657
+18,6.8050478761d-5,8636309
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─#
+
+
+
+
+    9475: accept=64.8%
+    9500: accept=64.8%
+    9525: accept=64.7%
+    9550: accept=64.8%
+    9575: accept=64.8%
+    9600: accept=64.8%
+    9625: accept=64.7%
+    9650: accept=64.8%
+    9675: accept=64.8%
+    9700: accept=64.8%
+    9725: accept=64.7%
+    9750: accept=64.7%
+    9775: accept=64.8%
+    9800: accept=64.7%
+    9825: accept=64.7%
+    9850: accept=64.8%
+    9875: accept=64.7%
+    9900: accept=64.8%
+    9925: accept=64.8%
+    9950: accept=64.7%
+    9975: accept=64.8%
+    10000: accept=64.7%
+    save 3/15: accept=64.8%
+    save 6/15: accept=64.8%
+    save 9/15: accept=64.7%
+    save 12/15: accept=64.8%
+    save 15/15: accept=64.8%
+[simplex] wrote /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m0.1-10k.csv
+r,phi_phi,n_samples
+0,1.7844279958d-1,300
+1,4.2338507235d-2,1500
+2,1.1872401689d-2,4160
+3,5.5802658818d-3,9322
+4,2.3119741205d-3,18901
+5,4.8054328730d-4,35189
+6,2.6886429305d-5,61720
+7,8.4608823968d-4,104851
+8,1.0271775581d-4,172659
+9,4.4440716743d-4,276334
+10,2.2572827559d-4,431435
+11,-6.7582039620d-4,660495
+12,-1.3257382761d-4,994834
+13,-2.8596320114d-5,1480888
+14,2.6456085037d-5,2171543
+15,-8.0215201012d-5,3132909
+16,1.3845862311d-4,4458312
+17,2.7932335094d-5,6250657
+18,6.8050478761d-5,8636309
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─# CDT_MASS=0.5d0 CDT_SCALE=1.0d0 CDT_NSRC=20 CDT_NTHERM=2000 CDT_NMEAS=10 \
+  bash ~/projects/CDT4D-lab/independent/NX02-simplex/src/run-simplex-sf.sh \
+    "$CFG" /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m0.5-deep.csv 2>&1 \
+  | grep -E "accept=|wrote"
+
+head -10 /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m0.5-deep.csv
+    25: accept=64.0%
+    50: accept=64.0%
+    75: accept=63.9%
+    100: accept=64.0%
+    125: accept=64.0%
+    150: accept=64.1%
+    175: accept=64.1%
+    200: accept=64.0%
+    225: accept=64.0%
+    250: accept=64.0%
+    275: accept=64.1%
+    300: accept=64.0%
+    325: accept=64.0%
+    350: accept=64.1%
+    375: accept=64.1%
+    400: accept=64.0%
+    425: accept=64.0%
+    450: accept=64.0%
+    475: accept=64.0%
+    500: accept=64.0%
+    525: accept=64.0%
+    550: accept=63.9%
+    575: accept=64.1%
+    600: accept=64.0%
+    625: accept=64.0%
+    650: accept=64.0%
+    675: accept=64.0%
+    700: accept=64.0%
+    725: accept=64.0%
+    750: accept=64.0%
+    775: accept=64.0%
+    800: accept=64.1%
+    825: accept=64.0%
+    850: accept=64.0%
+    875: accept=64.0%
+    900: accept=64.1%
+    925: accept=64.1%
+    950: accept=64.0%
+    975: accept=64.0%
+    1000: accept=64.0%
+    1025: accept=64.0%
+    1050: accept=64.0%
+    1075: accept=64.1%
+    1100: accept=64.1%
+    1125: accept=64.1%
+    1150: accept=64.0%
+    1175: accept=64.0%
+    1200: accept=64.1%
+    1225: accept=64.0%
+    1250: accept=64.0%
+    1275: accept=64.1%
+    1300: accept=64.0%
+    1325: accept=64.0%
+    1350: accept=64.0%
+    1375: accept=64.0%
+    1400: accept=64.1%
+    1425: accept=64.0%
+    1450: accept=64.0%
+    1475: accept=64.0%
+    1500: accept=64.1%
+    1525: accept=64.0%
+    1550: accept=64.0%
+    1575: accept=64.1%
+    1600: accept=64.1%
+    1625: accept=64.0%
+    1650: accept=64.1%
+    1675: accept=64.0%
+    1700: accept=64.0%
+    1725: accept=64.0%
+    1750: accept=64.0%
+    1775: accept=64.0%
+    1800: accept=64.0%
+    1825: accept=64.1%
+    1850: accept=64.1%
+    1875: accept=64.0%
+    1900: accept=64.0%
+    1925: accept=64.0%
+    1950: accept=64.1%
+    1975: accept=64.1%
+    2000: accept=64.1%
+    save 3/10: accept=64.0%
+    save 6/10: accept=64.1%
+    save 9/10: accept=64.0%
+[simplex] wrote /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m0.5-deep.csv
+r,phi_phi,n_samples
+0,2.4076665811d-1,200
+1,4.7543596017d-2,1000
+2,1.1053183305d-2,2798
+3,2.7396475015d-3,6238
+4,-7.2704360724d-4,12321
+5,4.6217215666d-3,22855
+6,5.2522057065d-6,40738
+7,-4.8235066768d-4,69491
+8,-2.2314266393d-4,114971
+
+┌──(quantum)─(root㉿kali)-[~/projects/5d]
+└─#
+
+[simplex] wrote /root/projects/CDT4D-lab/independent/NX02-simplex/results/chunk025-sx-m0.1d0-s1.csv
+

@@ -1,0 +1,8 @@
+L=2  N0=32  N5=3840  coface min/max = 720/720
+Regge action: 7648.0 {'N0': 32, 'N4': 11520, 'N5': 3840}
+sampled hinges        = 400
+max |deficit|         = 1.776e-15
+mean deficit          = 3.375e-16
+std  deficit          = 6.768e-16
+vertex curvature max |R| = 7.638e-14
+GEOMETRY CHECK PASSED

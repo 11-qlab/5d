@@ -1,0 +1,6 @@
+# ============================================================
+# exp06 / exp08 / exp11 (appended by fix_exp06_12.sh)
+# ============================================================
+name="exp06_spectral_dim"; bash experiments/run_exp06_spectral_dim.sh 2>&1 | tee "logs/${name}.log"; echo "Exit status: ${PIPESTATUS[0]}"
+name="exp08_cdt_scan";     bash experiments/run_exp08_cdt_scan.sh     2>&1 | tee "logs/${name}.log"; echo "Exit status: ${PIPESTATUS[0]}"
+name="exp11_fss";          bash experiments/run_exp11_fss.sh          2>&1 | tee "logs/${name}.log"; echo "Exit status: ${PIPESTATUS[0]}"

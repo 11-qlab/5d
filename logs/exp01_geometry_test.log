@@ -1,0 +1,13 @@
+NX5 self-test
+Vertices: 243
+5-simplices: 29160
+Minimum eigenvalue: 0.0
+Maximum eigenvalue: 84.0000000000007
+{
+  "K_symmetry_error": 0.0,
+  "M_symmetry_error": 0.0,
+  "constant_mode_error": 1.3944401189291966e-13,
+  "minimum_mass_eigenvalue": 0.1428571428571421,
+  "status": "PASS"
+}
+SELF-TEST PASSED

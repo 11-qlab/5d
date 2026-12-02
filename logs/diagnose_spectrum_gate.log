@@ -1,0 +1,12 @@
+=== lines mentioning spectrum / skip / size thresholds ===
+135:def generalized_spectrum(K, M):
+296:    print("[3/5] Computing generalized Laplacian spectrum...")
+298:    if n <= 500 and not args.skip_spectrum:
+299:        eig = generalized_spectrum(K, M)
+312:        print("Spectrum skipped: matrix too large or --skip-spectrum used.")
+505:    eig = generalized_spectrum(K, M)
+533:    parser.add_argument("--skip-spectrum", action="store_true")
+
+=== CLI flags visible from --help ===
+                         [--out OUT] [--skip-spectrum] [--self-test]
+  --skip-spectrum

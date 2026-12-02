@@ -1,0 +1,14 @@
+[1/5] Building periodic 5D simplicial geometry...
+Traceback (most recent call last):
+  File "/root/projects/5d/src/nx5_scalar_fem.py", line 554, in <module>
+    main()
+    ~~~~^^
+  File "/root/projects/5d/src/nx5_scalar_fem.py", line 550, in main
+    run(args)
+    ~~~^^^^^^
+  File "/root/projects/5d/src/nx5_scalar_fem.py", line 284, in run
+    K, M, nsimplex = build_geometry(args.L)
+                     ~~~~~~~~~~~~~~^^^^^^^^
+  File "/root/projects/5d/src/nx5_scalar_fem.py", line 25, in build_geometry
+    raise ValueError("Use L >= 3 to avoid degenerate periodic simplices.")
+ValueError: Use L >= 3 to avoid degenerate periodic simplices.

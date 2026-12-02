@@ -1,0 +1,30 @@
+Based on the current state of 4D Causal Dynamical Triangulations (CDT), the "non-existent" PhD projects are not gaps in the literature, but hard technical and conceptual walls that the CDT community has been unable to break through. These are the problems where no one has a working solution, making them genuine research frontiers.
+
+🧱 The Hard Walls: What Does Not Exist (Yet)
+
+1. Chiral Fermions on a Fluctuating Lattice (The "Neutrino/Higgs" Problem)
+The biggest open problem is coupling chiral fermions (like neutrinos or the left-handed parts of quarks and leptons) to CDT. The Nielsen-Ninomiya theorem proves that you cannot put a single chiral fermion on a lattice without creating spurious "doubler" particles. While workarounds exist for flat lattices (like domain-wall or overlap fermions), no one has a robust, generally accepted way to implement them on a fluctuating, random geometry like CDT. A PhD here would involve inventing a new lattice fermion formulation that preserves chirality on a dynamical triangulation. This is why we cannot simulate neutrinos on CDT today.
+
+2. A Controlled Continuum Limit for 4D CDT
+This is the "holy grail" of the field. CDT produces a beautiful emergent de Sitter universe, but we have not proven that this universe survives a true continuum limit (a \to 0). The simulations are restricted to universes only ~20 Planck lengths across. A PhD project would involve developing new algorithms (like "baby universe surgery") or massive-scale computing to push to much larger volumes and rigorously demonstrate that the phase transition is a true second-order critical point, allowing a continuum limit to be taken.
+
+3. Coupling to Realistic Gauge Fields (The "Yang-Mills" Problem)
+While scalar fields (like your NX-02) and simple U(1) gauge fields have been coupled to CDT, the non-perturbative coupling of non-Abelian gauge fields (like QCD's SU(3)) to 4D CDT is in its infancy. A PhD could focus on implementing SU(2) or SU(3) Yang-Mills theory on a CDT background. This is crucial for understanding the interaction of gravity with the strong force and is a necessary step before attempting the full Standard Model.
+
+🧭 The Deeper "Why": Open Conceptual Questions
+
+These are the fundamental mysteries a PhD student would be trying to solve:
+
+· The Geometric Origin of Dimensional Reduction: CDT, LQG, and asymptotic safety all show spacetime flows to ~2 dimensions at the Planck scale, but the geometric reason for this "dynamical dimensional reduction" has been an open question for 15 years. A project could investigate whether this is due to the fractal nature of the triangulations, the spectral properties of the Laplacian, or a fundamental change in the causal structure.
+· The Nature of the Phase Transitions: The CDT phase diagram has four phases (A, B, C, and Cb). While the B-C transition is thought to be second-order (and thus a candidate for a continuum limit), the order of the A-C transition and the critical exponents are still debated. A PhD could perform high-precision finite-size scaling to definitively map the phase diagram and extract these exponents.
+
+💎 Summary
+
+The non-existent PhD projects in 4D CDT are the bottlenecks:
+
+· Chiral Fermions: No known method exists for fluctuating lattices.
+· Continuum Limit: Not yet proven for 4D CDT.
+· Realistic Gauge Fields: Only just begun.
+· Dimensional Reduction: A 15-year-old mystery without a geometric explanation.
+
+These are not small gaps to be filled; they are the fundamental obstacles that currently prevent CDT from being a fully predictive theory of quantum gravity.
